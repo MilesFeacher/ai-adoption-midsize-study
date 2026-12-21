@@ -1,0 +1,35 @@
+name: Build universe and draw sample
+
+# Step 1 of the study. Run once, by hand, from the Actions tab.
+# Needs a repository secret SEC_USER_AGENT holding a name and email,
+# which the SEC requires on every automated request.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  universe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install packages
+        run: pip install requests
+
+      - name: Screen companies and draw the sample
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python pipeline/build_universe.py
+
+      - name: Save the results to the repo
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Universe and 100-company sample (seed 20261221)"
+          file_pattern: "data/universe/*"
