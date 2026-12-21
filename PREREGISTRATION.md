@@ -154,3 +154,9 @@ The study produces four pieces, built for firms and business groups that advise 
 ## Decisions
 
 All design decisions were settled on 2026-12-21: a 100-company sample, a $250 million to $2 billion revenue band, Miles as the only hand-labeler, annual labeling sessions with Claude, and an event window from each company’s first AI announcement to the latest fiscal year. The document is ready to commit before any data is pulled.
+
+## Clarifications and deviations
+
+| Date | Change | Why | Data seen before the change |
+| --- | --- | --- | --- |
+| 2026-12-21 | "US public company" means any company that files 10-Ks with the SEC, wherever it is headquartered. The first draw had also excluded 147 companies headquartered outside the US; the sample was redrawn with them included, same seed. | The numbered sampling rules never required US headquarters; that filter was added by interpretation. | Company names and fiscal 2019 revenue only. No AI text or outcome data. |
