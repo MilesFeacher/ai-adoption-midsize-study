@@ -189,7 +189,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 709283,QUANTUM CORP /DE/,US-CA,402949000,3572,Computer Storage Devices,,2,2026-03-31,QMCO,fewer than three 10-Ks for fiscal 2017-2019
 711377,NEOGEN CORP,US-MI,418170000,2835,In Vitro & In Vivo Diagnostic Substances,D,3,2026-05-31,NEOG,eligible
 712034,ACCO BRANDS Corp,US-IL,1955700000,2780,"Blankbooks, Looseleaf Binders & Bookbindg & Relatd Work",D,3,2025-12-31,ACCO,eligible
-714284,"SORL Auto Parts, Inc.",CN-,540188479,,,,0,,,not a US location
+714284,"SORL Auto Parts, Inc.",CN-,540188479,3714,Motor Vehicle Parts & Accessories,D,3,2019-12-31,,eligible
 715787,INTERFACE INC,US-GA,1343029000,2273,Carpets & Rugs,D,4,2025-12-28,TILE,eligible
 716133,CINCINNATI BELL INC,US-OH,1536700000,4813,Telephone Communications (No Radiotelephone),E,3,2025-12-31,,eligible
 716634,READING INTERNATIONAL INC,US-NY,276800000,7830,Services-Motion Picture Theaters,I,3,2025-12-31,RDI RDIB,eligible
@@ -301,7 +301,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 856982,MERIT MEDICAL SYSTEMS INC,US-UT,994852000,3841,Surgical & Medical Instruments & Apparatus,D,3,2025-12-31,MMSI,eligible
 857005,PTC INC.,US-MA,1255631000,7372,Services-Prepackaged Software,,3,2026-09-30,PTC,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 857855,UNITED COMMUNITY BANKS INC,US-GA,560957000,6022,State Commercial Banks,,3,2025-12-31,UCB,financial firm (SIC 6000-6799)
-857949,"ENLIGHTIFY, INC.",CN-,294320803,,,,0,,,not a US location
+857949,Enlightify Inc.,CN-,294320803,2870,Agricultural Chemicals,D,3,2025-06-30,,eligible
 858655,HAYNES INTERNATIONAL INC,US-IN,490215000,3310,"Steel Works, Blast Furnaces & Rolling & Finishing Mills",D,3,2023-09-30,,eligible
 859598,SEACOR HOLDINGS INC /NEW/,US-FL,799966000,4412,Deep Sea Foreign Transportation of  Freight,E,3,2020-12-31,,eligible
 860546,COPT DEFENSE PROPERTIES,US-MD,611821000,6798,Real Estate Investment Trusts,,3,2025-12-31,CDP,financial firm (SIC 6000-6799)
@@ -347,7 +347,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 885245,BUCKLE INC,US-NE,900254000,5651,Retail-Family Clothing Stores,G,3,2026-01-31,BKE,eligible
 885550,CREDIT ACCEPTANCE CORP,US-MI,1489000000,6141,Personal Credit Institutions,,3,2025-12-31,CACC,financial firm (SIC 6000-6799)
 885568,OLD DOMINION ELECTRIC COOPERATIVE,US-VA,932682000,4911,Electric Services,E,3,2025-12-31,,eligible
-885740,SAPIENS INTERNATIONAL CORPORATION N.V.,IL-,325674000,,,,0,,,not a US location
+885740,SAPIENS INTERNATIONAL CORP N V,IL-,325674000,7372,Services-Prepackaged Software,,0,,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 885978,U S PHYSICAL THERAPY INC /NV,US-TX,481969000,8000,Services-Health Services,I,3,2025-12-31,USPH,eligible
 886346,KADANT INC,US-MA,704644000,3550,Special Industry Machinery (No Metalworking Machinery),D,3,2026-01-03,KAI,eligible
 886835,SUPERIOR ENERGY SERVICES INC,US-TX,972052000,1389,"Oil & Gas Field Services, NEC",B,3,2023-12-31,,eligible
@@ -372,8 +372,8 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 896264,USANA HEALTH SCIENCES INC,US-UT,1060902000,2833,Medicinal Chemicals & Botanical Products,D,3,2026-01-03,USNA,eligible
 896841,"AVID TECHNOLOGY, INC.",US-MA,411788000,7372,Services-Prepackaged Software,,3,2022-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 897077,ALAMO GROUP INC,US-TX,1119138000,3523,Farm Machinery & Equipment,D,3,2025-12-31,ALG,eligible
-897322,GILAT SATELLITE NETWORKS LTD,IL-,257334000,,,,0,,,not a US location
-897448,AMARIN CORP PLC\UK,IE-,429755000,,,,0,,,not a US location
+897322,GILAT SATELLITE NETWORKS LTD,IL-,257334000,3663,Radio & Tv Broadcasting & Communications Equipment,,0,,GILT,fewer than three 10-Ks for fiscal 2017-2019
+897448,AMARIN CORP PLC\UK,IE-,429755000,2834,Pharmaceutical Preparations,D,3,2025-12-31,AMRN,eligible
 899394,"HARBOR DIVERSIFIED, INC.",US-WI,263605000,4512,"Air Transportation, Scheduled",,1,2025-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 899629,ACADIA REALTY TRUST,US-NY,289585000,6798,Real Estate Investment Trusts,,3,2025-12-31,AKR,financial firm (SIC 6000-6799)
 899689,VORNADO REALTY TRUST,US-NY,1924700000,6798,Real Estate Investment Trusts,,3,2025-12-31,VNO VNORP VNO-PL VNO-PM VNO-PN VNO-PO,financial firm (SIC 6000-6799)
@@ -388,7 +388,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 906338,TARO PHARMACEUTICAL INDUSTRIES LTD,US-NY,644769000,2834,Pharmaceutical Preparations,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 906465,QCR HOLDINGS INC,US-IL,294844000,6022,State Commercial Banks,,3,2025-12-31,QCRH,financial firm (SIC 6000-6799)
 907471,"PATHWARD FINANCIAL, INC.",US-SD,486752000,6021,National Commercial Banks,,3,2026-09-30,CASH,financial firm (SIC 6000-6799)
-909494,TUCOWS INC /PA/,CA-ON,337145000,,,,0,,,not a US location
+909494,TUCOWS INC /PA/,CA-ON,337145000,7374,Services-Computer Processing & Data Preparation,,3,2025-12-31,TCX,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 910108,LXP Industrial Trust,US-NY,325969000,6798,Real Estate Investment Trusts,,3,2025-12-31,LXP LXP-PC,financial firm (SIC 6000-6799)
 910329,MEDIFAST INC,US-MD,713672000,2090,Miscellaneous Food Preparations & Kindred Products,D,3,2025-12-31,MED,eligible
 910606,REGENCY CENTERS CORP,US-FL,1133138000,6798,Real Estate Investment Trusts,,3,2025-12-31,REG REGCO REGCP,financial firm (SIC 6000-6799)
@@ -397,7 +397,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 911109,MOBILE MINI INC,US-AZ,612625000,3443,Fabricated Plate Work (Boiler Shops),D,3,2019-12-31,,eligible
 911177,CASELLA WASTE SYSTEMS INC,US-VT,743290000,4953,Refuse Systems,E,3,2025-12-31,CWST,eligible
 911649,STANDARD DIVERSIFIED INC.,US-NY,391778000,2100,Tobacco Products,D,3,2019-12-31,,eligible
-911971,TEEKAY CORP,BM-,1275045000,,,,0,,,not a US location
+911971,TEEKAY CORP LTD,BM-,1275045000,4412,Deep Sea Foreign Transportation of  Freight,,0,,TK,fewer than three 10-Ks for fiscal 2017-2019
 912093,VIAVI SOLUTIONS INC.,US-AZ,1136300000,3674,Semiconductors & Related Devices,,3,2026-06-27,VIAV,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 912242,MACERICH CO,US-CA,927462000,6798,Real Estate Investment Trusts,,3,2025-12-31,MAC,financial firm (SIC 6000-6799)
 912562,"GIBRALTAR INDUSTRIES, INC.",US-NY,898233000,3310,"Steel Works, Blast Furnaces & Rolling & Finishing Mills",D,3,2025-12-31,ROCK,eligible
@@ -406,7 +406,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 912728,FORWARD AIR CORP,US-TN,1215187000,4731,Arrangement of  Transportation of  Freight & Cargo,E,3,2025-12-31,FWRD,eligible
 912766,"LAUREATE EDUCATION, INC.",US-FL,1212070000,8200,Services-Educational Services,I,3,2025-12-31,LAUR,eligible
 913241,"STEVEN MADDEN, LTD.",US-NY,1787157000,3140,"Footwear, (No Rubber)",D,3,2025-12-31,SHOO,eligible
-913290,Frontline Ltd.,BM-,957322000,,,,0,,,not a US location
+913290,Frontline plc,BM-,957322000,4412,Deep Sea Foreign Transportation of  Freight,,0,,FRO,fewer than three 10-Ks for fiscal 2017-2019
 914025,PLANTRONICS INC /CA/,US-CA,1696990000,3661,Telephone & Telegraph Apparatus,D,3,2022-04-02,,eligible
 914475,NEUROCRINE BIOSCIENCES INC,US-CA,788100000,2836,"Biological Products, (No Diagnostic Substances)",D,3,2025-12-31,NBIX,eligible
 914712,Steel Connect LLC,US-NY,819830000,7389,"Services-Business Services, NEC",I,3,2024-07-31,,eligible
@@ -425,14 +425,14 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 921082,"HIGHWOODS PROPERTIES, INC.",US-NC,735979000,6798,Real Estate Investment Trusts,,3,2025-12-31,HIW,financial firm (SIC 6000-6799)
 921299,"KYNTRA BIO, INC.",US-CA,256577000,2834,Pharmaceutical Preparations,D,3,2025-12-31,KYNB,eligible
 921557,REPUBLIC BANCORP INC /KY/,US-KY,311134000,6022,State Commercial Banks,,3,2025-12-31,RBCAA,financial firm (SIC 6000-6799)
-921582,IMAX Corporation,CA-ON,395664000,,,,0,,,not a US location
+921582,IMAX CORP,CA-ON,395664000,3861,Photographic Equipment & Supplies,D,3,2025-12-31,IMAX,eligible
 921638,SSR MINING INC.,US-CO,606850000,6795,Mineral Royalty Traders,,0,2025-12-31,SSRM SSRGF,financial firm (SIC 6000-6799)
 921825,FIRST INDUSTRIAL REALTY TRUST INC,US-IL,425984000,6798,Real Estate Investment Trusts,,3,2025-12-31,FR,financial firm (SIC 6000-6799)
 922358,FERRELLGAS PARTNERS L P,US-KS,1684392000,5900,Retail-Miscellaneous Retail,G,3,2026-07-31,FGPR,eligible
 923571,US XPRESS ENTERPRISES INC,US-TN,1707361000,4213,Trucking (No Local),,2,2022-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 924822,MILLER INDUSTRIES INC /TN/,US-TN,818166000,3713,Truck & Bus Bodies,D,3,2025-12-31,MLR,eligible
 924901,"Veris Residential, Inc.",US-NJ,357202000,6798,Real Estate Investment Trusts,,3,2025-12-31,,financial firm (SIC 6000-6799)
-925645,CENTRAL EUROPEAN MEDIA ENTERPRISES LTD,CZ-,694804000,,,,0,,,not a US location
+925645,CENTRAL EUROPEAN MEDIA ENTERPRISES LTD,CZ-,694804000,4833,Television Broadcasting Stations,E,3,2019-12-31,,eligible
 926282,"ADTRAN Holdings, Inc.",US-AL,530061000,3661,Telephone & Telegraph Apparatus,D,3,2025-12-31,ADTN,eligible
 926326,"OMNICELL, INC.",US-CA,897027000,3571,Electronic Computers,D,3,2025-12-31,OMCL,eligible
 927003,ADVANCED ENERGY INDUSTRIES INC,US-CO,788948000,3679,"Electronic Components, NEC",D,3,2025-12-31,AEIS,eligible
@@ -440,7 +440,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 928022,Callon Petroleum Co,US-TX,671572000,1311,Crude Petroleum & Natural Gas,B,3,2023-12-31,,eligible
 928465,AMCON DISTRIBUTING CO,US-NE,1392388157,5141,"Wholesale-Groceries, General Line",F,3,2026-09-30,DIT,eligible
 928658,"COVENANT LOGISTICS GROUP, INC.",US-TN,885387000,4213,Trucking (No Local),E,3,2025-12-31,CVLG,eligible
-928876,TOWER SEMICONDUCTOR LTD,IL-,1234003000,,,,0,,,not a US location
+928876,TOWER SEMICONDUCTOR LTD,IL-,1234003000,3674,Semiconductors & Related Devices,,0,,TSEM,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 929940,ASPENTECH Corp,US-MA,596682000,7371,Services-Computer Programming Services,,3,2021-06-30,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 930420,KFORCE INC,US-FL,1347387000,7363,Services-Help Supply Services,I,3,2025-12-31,KFRC,eligible
 931148,GRAFTECH INTERNATIONAL LTD,US-OH,1790793000,3620,Electrical Industrial Apparatus,,2,2025-12-31,EAF,fewer than three 10-Ks for fiscal 2017-2019
@@ -452,7 +452,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 937556,MASIMO CORP,US-CA,937837000,3845,Electromedical & Electrotherapeutic Apparatus,D,3,2026-01-03,,eligible
 939767,"EXELIXIS, INC.",US-CA,967775000,2836,"Biological Products, (No Diagnostic Substances)",D,3,2026-01-02,EXEL,eligible
 939930,"PYXUS INTERNATIONAL, INC.",US-NC,1527261000,5150,Wholesale-Farm Product Raw Materials,F,3,2026-03-31,PYYX,eligible
-943184,"EVER-GLORY INTERNATIONAL GROUP, INC.",CN-,383101000,,,,0,,,not a US location
+943184,"Ever-Glory International Group, Inc.",CN-,383101000,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,D,3,2021-12-31,,eligible
 944148,"CBIZ, Inc.",US-OH,948424000,7389,"Services-Business Services, NEC",I,3,2025-12-31,,eligible
 944314,"LIFE STORAGE, INC.",US-NY,574739000,6798,Real Estate Investment Trusts,,3,2022-12-31,,financial firm (SIC 6000-6799)
 944809,"OPKO HEALTH, INC.",US-FL,901935000,2834,Pharmaceutical Preparations,D,3,2025-12-31,OPK,eligible
@@ -462,13 +462,13 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 949039,"DIAMOND OFFSHORE DRILLING, INC.",US-TX,980644000,1381,Drilling Oil & Gas Wells,B,3,2023-12-31,,eligible
 949157,CENTURY ALUMINUM CO,US-IL,1836600000,3334,Primary Production of  Aluminum,D,3,2025-12-31,CENX,eligible
 949870,BOSTON BEER CO INC,US-MA,1329108000,2082,Malt Beverages,D,3,2025-12-27,SAM,eligible
-1000177,NORDIC AMERICAN TANKERS Ltd,BM-,317220000,,,,0,,,not a US location
-1000229,CORE LABORATORIES N.V.,NL-,668210000,,,,0,,,not a US location
+1000177,NORDIC AMERICAN TANKERS Ltd,BM-,317220000,4400,Water Transportation,,0,,NAT,fewer than three 10-Ks for fiscal 2017-2019
+1000229,CORE LABORATORIES N V,NL-,668210000,1389,"Oil & Gas Field Services, NEC",B,3,2022-12-31,,eligible
 1000623,"Mativ Holdings, Inc.",US-GA,1022800000,2621,Paper Mills,D,3,2025-12-31,MATV,eligible
 1001385,"NWPX Infrastructure, Inc.",US-WA,279317000,3317,Steel Pipe & Tubes,D,3,2025-12-31,NWPX,eligible
 1002517,"Nuance Communications, Inc.",US-MA,1271249000,7372,Services-Prepackaged Software,,3,2021-09-30,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1002590,"STAR GROUP, L.P.",US-CT,1753872000,5990,"Retail-Retail Stores, NEC",G,3,2026-09-30,SGU,eligible
-1003935,NICE LTD.,IL-,1573912000,,,,0,,,not a US location
+1003935,NICE Ltd.,IL-,1573912000,7372,Services-Prepackaged Software,,0,,NICE NCSYF,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1004989,"SPAR Group, Inc.",US-MI,252876000,7389,"Services-Business Services, NEC",I,3,2025-12-31,SGRP,eligible
 1005210,SUBURBAN PROPANE PARTNERS LP,US-NJ,1267705000,5900,Retail-Miscellaneous Retail,G,3,2026-09-26,SPH,eligible
 1005229,COLUMBUS MCKINNON CORP,US-NY,809162000,3531,Construction Machinery & Equip,D,3,2026-03-31,CMCO,eligible
@@ -479,7 +479,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1006837,INNOVATE Corp.,US-NY,1077000000,3440,Fabricated Structural Metal Products,D,3,2025-12-31,VATE,eligible
 1008654,TUPPERWARE BRANDS CORP,US-FL,1614100000,3089,"Plastics Products, NEC",D,3,2022-12-31,,eligible
 1009829,JAKKS PACIFIC INC,US-CA,598649000,3944,"Games, Toys & Children's Vehicles (No Dolls & Bicycles)",D,3,2025-12-31,JAKK,eligible
-1010134,ICTS INTERNATIONAL N.V.,NL-,333307000,,,,0,,,not a US location
+1010134,ICTS INTERNATIONAL N V,NL-,333307000,7389,"Services-Business Services, NEC",,0,,ICTSF,fewer than three 10-Ks for fiscal 2017-2019
 1010612,SYKES ENTERPRISES INC,US-FL,1614762000,7373,Services-Computer Integrated Systems Design,,3,2020-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1011452,"Medical Information Technology, Inc.",US-MA,493844632,7372,Services-Prepackaged Software,,3,2019-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1011570,KNOLL INC,US-PA,1428100000,2590,Miscellaneous Furniture & Fixtures,D,3,2020-12-31,,eligible
@@ -491,8 +491,8 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1013880,"TTEC Holdings, Inc.",US-CO,1643704000,7363,Services-Help Supply Services,I,3,2025-12-31,TTEC,eligible
 1013934,"Strategic Education, Inc.",US-VA,997137000,8200,Services-Educational Services,I,3,2025-12-31,STRA,eligible
 1014473,VERISIGN INC/CA,US-VA,1231661000,7371,Services-Computer Programming Services,,3,2025-12-31,VRSN,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1015820,QIAGEN N.V.,NL-,1526424000,,,,0,,,not a US location
-1015922,CHECK POINT SOFTWARE TECHNOLOGIES LTD.,IL-,1994800000,,,,0,,,not a US location
+1015820,QIAGEN N.V.,NL-,1526424000,2836,"Biological Products, (No Diagnostic Substances)",,0,,QGEN,fewer than three 10-Ks for fiscal 2017-2019
+1015922,CHECK POINT SOFTWARE TECHNOLOGIES LTD,IL-,1994800000,7372,Services-Prepackaged Software,,0,,CHKP,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1016281,CARRIAGE SERVICES INC,US-TX,274107000,7200,Services-Personal Services,I,3,2025-12-31,CSV,eligible
 1017480,HIBBETT INC,US-AL,1184234000,5940,Retail-Miscellaneous Shopping Goods Stores,G,3,2024-02-03,,eligible
 1018164,WILLIS LEASE FINANCE CORP,US-FL,409160000,5080,"Wholesale-Machinery, Equipment & Supplies",F,3,2025-12-31,WLFC,eligible
@@ -506,7 +506,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1025378,W. P. Carey Inc.,US-NY,1232766000,6798,Real Estate Investment Trusts,,3,2025-12-31,WPC,financial firm (SIC 6000-6799)
 1025996,KILROY REALTY CORP,US-CA,837454000,6798,Real Estate Investment Trusts,,3,2025-12-31,KRC,financial firm (SIC 6000-6799)
 1026655,CORE MOLDING TECHNOLOGIES INC,US-OH,284290000,3089,"Plastics Products, NEC",D,3,2025-12-31,CMT,eligible
-1029145,Golden Ocean Group Limited,BM-,705799000,,,,0,,,not a US location
+1029145,Golden Ocean Group Ltd,BM-,705799000,4400,Water Transportation,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1029730,LADENBURG THALMANN FINANCIAL SERVICES INC.,US-FL,1469302000,6211,"Security Brokers, Dealers & Flotation Companies",,3,2019-12-31,,financial firm (SIC 6000-6799)
 1029831,HILLMAN COMPANIES INC,US-OH,1214362000,5080,"Wholesale-Machinery, Equipment & Supplies",F,3,2020-12-26,,eligible
 1031029,"Startek, Inc.",US-CO,659205000,7363,Services-Help Supply Services,,2,2022-12-31,,fewer than three 10-Ks for fiscal 2017-2019
@@ -532,7 +532,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1044777,OneSpan Inc.,US-IL,253484000,7373,Services-Computer Integrated Systems Design,,3,2025-12-31,OSPN,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1045309,W R GRACE & CO,US-MD,1958100000,2800,Chemicals & Allied Products,D,3,2020-12-31,,eligible
 1045450,EPR PROPERTIES,US-MO,651969000,6798,Real Estate Investment Trusts,,3,2025-12-31,EPR EPR-PC EPR-PE EPR-PG,financial firm (SIC 6000-6799)
-1046102,Ritchie Bros. Auctioneers Incorporated,CA-,1318641000,,,,0,,,not a US location
+1046102,RB GLOBAL INC.,CA-,1318641000,7389,"Services-Business Services, NEC",I,3,2025-12-31,RBA,eligible
 1046311,CHOICE HOTELS INTERNATIONAL INC /DE,US-MD,1114820000,7011,Hotels & Motels,I,3,2025-12-31,CHH,eligible
 1046568,PERDOCEO EDUCATION Corp,US-IL,627704000,8200,Services-Educational Services,I,3,2025-12-31,PRDO,eligible
 1047335,NATIONAL HEALTHCARE CORP,US-TN,996383000,8051,Services-Skilled Nursing Care Facilities,I,3,2025-12-31,NHC,eligible
@@ -540,7 +540,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1048477,BIOMARIN PHARMACEUTICAL INC,US-CA,1704048000,2834,Pharmaceutical Preparations,D,3,2025-12-31,BMRN,eligible
 1049502,MKS INC,US-MA,1899800000,3823,"Industrial Instruments For Measurement, Display, and Control",D,3,2025-12-31,MKSI,eligible
 1049521,MERCURY SYSTEMS INC,US-MA,654744000,3670,Electronic Components & Accessories,D,3,2026-07-03,MRCY,eligible
-1050140,DESCARTES SYSTEMS GROUP INC,CA-ON,325791000,,,,0,,,not a US location
+1050140,DESCARTES SYSTEMS GROUP INC,CA-ON,325791000,7372,Services-Prepackaged Software,,0,,DSGX,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1050446,Strategy Inc,US-VA,486327000,6199,Finance Services,,3,2025-12-31,MSTR STRC STRD STRF STRK,financial firm (SIC 6000-6799)
 1050606,"SALEM MEDIA GROUP, INC. /DE/",US-TX,253898000,4832,Radio Broadcasting Stations,E,3,2022-12-31,,eligible
 1052100,WADDELL & REED FINANCIAL INC,US-KS,1070315000,6211,"Security Brokers, Dealers & Flotation Companies",,3,2020-12-31,,financial firm (SIC 6000-6799)
@@ -556,7 +556,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1057060,MARINEMAX INC,US-FL,1237153000,5531,Retail-Auto & Home Supply Stores,G,3,2026-09-30,HZO,eligible
 1057352,"COSTAR GROUP, INC.",US-DC,1399719000,7389,"Services-Business Services, NEC",I,3,2025-12-31,CSGP,eligible
 1057379,"HACKETT GROUP, INC.",US-FL,282472000,8742,Services-Management Consulting Services,I,3,2025-12-26,HCKT,eligible
-1057706,FIRST BANCORP.,PR-,766469000,,,,0,,,not a US location
+1057706,FIRST BANCORP /PR/,PR-,766469000,6022,State Commercial Banks,,3,2025-12-31,FBP,financial firm (SIC 6000-6799)
 1057877,IDACORP INC,US-ID,1285286000,4911,Electric Services,E,3,2025-12-31,IDA,eligible
 1058623,CUMULUS MEDIA INC,US-GA,1113445000,4832,Radio Broadcasting Stations,E,3,2025-12-31,CMLSQ,eligible
 1059262,SP Plus Corp,US-IL,1663700000,7510,Services-Auto Rental & Leasing (No Drivers),I,3,2023-12-31,,eligible
@@ -575,7 +575,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1069899,PHIBRO ANIMAL HEALTH CORP,US-NJ,827995000,2834,Pharmaceutical Preparations,D,3,2026-06-30,PAHC,eligible
 1069996,FedNat Holding Co,US-FL,414961000,6331,"Fire, Marine & Casualty Insurance",,3,2021-12-31,,financial firm (SIC 6000-6799)
 1070081,"PTC THERAPEUTICS, INC.",US-NJ,306980000,2834,Pharmaceutical Preparations,D,3,2025-12-31,PTCT,eligible
-1070235,BlackBerry Limited,CA-ON,1040000000,,,,0,,,not a US location
+1070235,BLACKBERRY Ltd,CA-ON,1040000000,7372,Services-Prepackaged Software,,0,2026-02-28,BB,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1070412,CNX Resources Corp,US-PA,1922449000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,CNX,eligible
 1070494,ACADIA PHARMACEUTICALS INC,US-CA,339076000,2834,Pharmaceutical Preparations,D,3,2025-12-31,ACAD,eligible
 1070985,"CoreCivic, Inc.",US-TN,1980689000,6798,Real Estate Investment Trusts,,3,2025-12-31,CXW,financial firm (SIC 6000-6799)
@@ -604,14 +604,14 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1089819,Cleco Corporate Holdings LLC,US-LA,1639605000,4911,Electric Services,E,3,2025-12-31,,eligible
 1090061,OMNOVA SOLUTIONS INC,US-OH,736200000,3060,"Fabricated Rubber Products, NEC",D,3,2019-11-30,,eligible
 1090425,LAMAR ADVERTISING CO/NEW,US-LA,1753644000,6798,Real Estate Investment Trusts,,3,2025-12-31,LAMR,financial firm (SIC 6000-6799)
-1091748,"ARGO GROUP INTERNATIONAL HOLDINGS, LTD.",BM-,1960900000,,,,0,,,not a US location
+1091748,"Argo Group International Holdings, Inc.",BM-,1960900000,6361,Title Insurance,,3,2024-12-31,,financial firm (SIC 6000-6799)
 1091883,CIRCOR INTERNATIONAL INC,US-MA,957262000,3490,Miscellaneous Fabricated Metal Products,D,3,2022-12-31,,eligible
 1091907,"WORLD WRESTLING ENTERTAINMENT, LLC",US-CT,960442000,7812,Services-Motion Picture & Video Tape Production,I,3,2022-12-31,,eligible
 1092699,SPS COMMERCE INC,US-MN,279124000,7372,Services-Prepackaged Software,,3,2025-12-31,SPSC,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1092796,"SMITH & WESSON BRANDS, INC.",US-MA,529618000,3480,"Ordnance & Accessories, (No Vehicles/Guided Missiles)",D,3,2026-04-30,SWBI,eligible
 1093082,HUTTIG BUILDING PRODUCTS INC,US-MO,812000000,5030,Wholesale-Lumber & Other Construction Materials,F,3,2021-12-31,,eligible
 1093557,DEXCOM INC,US-CA,1476000000,3841,Surgical & Medical Instruments & Apparatus,D,3,2025-12-31,DXCM,eligible
-1094366,RADWARE LTD,IL-,252072000,,,,0,,,not a US location
+1094366,RADWARE LTD,IL-,252072000,7389,"Services-Business Services, NEC",,0,,RDWR,fewer than three 10-Ks for fiscal 2017-2019
 1095315,PFSWEB INC,US-TX,294022000,7389,"Services-Business Services, NEC",I,3,2022-12-31,,eligible
 1095565,HEALTHSTREAM INC,US-TN,254112000,7370,"Services-Computer Programming, Data Processing, Etc.",,3,2025-12-31,HSTM,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1095651,Safehold Inc.,US-NY,273705000,6798,Real Estate Investment Trusts,,3,2025-12-31,SAFE,financial firm (SIC 6000-6799)
@@ -627,26 +627,26 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1104657,MATERION Corp,US-OH,1185424000,3460,Metal Forgings & Stampings,D,3,2025-12-31,MTRN,eligible
 1107843,"QUALYS, INC.",US-CA,321607000,7372,Services-Prepackaged Software,,3,2025-12-31,QLYS,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1108134,Beacon Financial Corp,US-MA,449260000,6036,"Savings Institutions, Not Federally Chartered",,3,2025-12-31,BBT,financial firm (SIC 6000-6799)
-1108320,SMTC CORP,CA-ON,372511000,,,,0,,,not a US location
+1108320,SMTC CORP,CA-ON,372511000,3672,Printed Circuit Boards,D,4,2021-01-03,,eligible
 1108426,TXNM ENERGY INC,US-NM,1457603000,4911,Electric Services,E,3,2025-12-31,TXNM,eligible
 1108827,"QEP RESOURCES, INC.",US-CO,1206200000,1311,Crude Petroleum & Natural Gas,B,3,2020-12-31,,eligible
 1109116,ENTRAVISION COMMUNICATIONS CORP,US-CA,273575000,4833,Television Broadcasting Stations,E,3,2025-12-31,EVC,eligible
 1109189,"BASIC ENERGY SERVICES, INC.",US-TX,710135000,1389,"Oil & Gas Field Services, NEC",B,3,2020-12-31,,eligible
 1110805,NuStar Energy L.P.,US-TX,1498021000,4610,Pipe Lines (No Natural Gas),E,3,2023-12-31,,eligible
-1111863,"SIERRA WIRELESS, INC",CA-BC,547276000,,,,0,,,not a US location
+1111863,SIERRA WIRELESS INC,CA-BC,547276000,3663,Radio & Tv Broadcasting & Communications Equipment,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1111928,IPG PHOTONICS CORP,US-MA,1314581000,3674,Semiconductors & Related Devices,,3,2025-12-31,IPGP,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1113232,AXCELIS TECHNOLOGIES INC,US-MA,342958000,3559,"Special Industry Machinery, NEC",D,3,2025-12-31,ACLS,eligible
 1113809,BUILD-A-BEAR WORKSHOP INC,US-MO,338543000,5945,"Retail-Hobby, Toy & Game Shops",,2,2026-01-31,BBW,fewer than three 10-Ks for fiscal 2017-2019
 1114483,Integer Holdings Corp,US-TX,1258094000,3845,Electromedical & Electrotherapeutic Apparatus,D,3,2025-12-31,ITGR,eligible
 1115128,Quotient Technology Inc.,US-UT,436160000,7310,Services-Advertising,I,3,2022-12-31,,eligible
 1117297,"QUINSTREET, INC",US-CA,455154000,7389,"Services-Business Services, NEC",I,3,2026-06-30,QNST,eligible
-1119769,CERAGON NETWORKS LTD,IL-,285583000,,,,0,,,not a US location
+1119769,CERAGON NETWORKS LTD,IL-,285583000,3663,Radio & Tv Broadcasting & Communications Equipment,,0,,CRNT,fewer than three 10-Ks for fiscal 2017-2019
 1121142,Maxar Technologies Inc.,US-CO,1666000000,3663,Radio & Tv Broadcasting & Communications Equipment,,2,2022-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 1121484,"OIL STATES INTERNATIONAL, INC",US-TX,1017354000,3533,Oil & Gas Field Machinery & Equipment,D,3,2025-12-31,OIS,eligible
 1122904,"NETGEAR, INC.",US-CA,998763000,3576,Computer Communications Equipment,D,3,2025-12-31,NTGR,eligible
 1124140,EXACT SCIENCES CORP,US-WI,876293000,8071,Services-Medical Laboratories,I,3,2025-12-31,,eligible
 1124804,Veradigm Inc.,US-IL,1632611000,7373,Services-Computer Integrated Systems Design,,3,2025-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1126874,ENERPLUS CORPORATION,CA-AB,945894000,,,,0,,,not a US location
+1126874,ENERPLUS Corp,CA-AB,945894000,1311,Crude Petroleum & Natural Gas,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1126956,SPIRE INC,US-MO,1952400000,4924,Natural Gas Distribution,E,3,2026-09-30,SR SRJN,eligible
 1127703,PROASSURANCE CORP,US-AL,999834000,6331,"Fire, Marine & Casualty Insurance",,3,2025-12-31,,financial firm (SIC 6000-6799)
 1129155,"MARINE PRODUCTS GROUP, LLC",US-GA,292136000,3730,Ship & Boat Building & Repairing,D,3,2025-12-31,,eligible
@@ -664,7 +664,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1145197,INSULET CORP,US-MA,738200000,3841,Surgical & Medical Instruments & Apparatus,D,3,2025-12-31,PODD,eligible
 1156388,BIG 5 SPORTING GOODS Corp,US-CA,996495000,5940,Retail-Miscellaneous Shopping Goods Stores,G,4,2024-12-29,,eligible
 1157408,"Stride, Inc.",US-VA,1015752000,8200,Services-Educational Services,I,3,2026-06-30,LRN,eligible
-1157762,"China Automotive Systems, Inc.",CN-,431427000,,,,0,,,not a US location
+1157762,CHINA AUTOMOTIVE SYSTEMS INC/2,CN-,431427000,3714,Motor Vehicle Parts & Accessories,D,3,2024-12-31,,eligible
 1158172,"COMSCORE, INC.",US-VA,388645000,7389,"Services-Business Services, NEC",I,3,2025-12-31,SCOR,eligible
 1158324,"COGENT COMMUNICATIONS HOLDINGS, INC.",US-,546159000,4899,"Communications Services, NEC",E,3,2025-12-31,CCOI,eligible
 1159167,IROBOT CORP,US-MA,1214010000,3630,Household Appliances,D,3,2024-12-28,,eligible
@@ -673,7 +673,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1163609,SOUTH DAKOTA SOYBEAN PROCESSORS LLC,US-SD,371275766,2070,Fats & Oils,D,3,2025-12-31,SDSYA,eligible
 1164863,Enpro Inc.,US-NC,1205700000,3050,"Gaskets, Packg & Sealg Devices & Rubber & Plastics Hose",D,3,2025-12-31,NPO,eligible
 1166388,VERINT SYSTEMS INC,US-NY,1303634000,7373,Services-Computer Integrated Systems Design,,4,2025-01-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1166663,TSAKOS ENERGY NAVIGATION LIMITED,GR-,597452000,,,,0,,,not a US location
+1166663,TSAKOS ENERGY NAVIGATION LTD,GR-,597452000,4412,Deep Sea Foreign Transportation of  Freight,,0,,TEN TEN-PE TEN-PF,fewer than three 10-Ks for fiscal 2017-2019
 1169445,"TruBridge, Inc.",US-AL,274634000,7371,Services-Computer Programming Services,,3,2025-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1169561,COMMVAULT SYSTEMS INC,US-NJ,670885000,7372,Services-Prepackaged Software,,3,2026-03-31,CVLT,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1169988,"BOINGO WIRELESS, INC.",US-CA,263790000,4899,"Communications Services, NEC",E,3,2020-12-31,,eligible
@@ -681,7 +681,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1171486,NATURAL RESOURCE PARTNERS LP,US-TX,257437000,1221,Bituminous Coal & Lignite Surface Mining,B,3,2025-12-31,NRP,eligible
 1171759,RED ROBIN GOURMET BURGERS INC,US-CO,1315014000,5812,Retail-Eating  Places,G,3,2025-12-28,RRGB,eligible
 1172052,SAFETY INSURANCE GROUP INC,US-MA,877753000,6331,"Fire, Marine & Casualty Insurance",,3,2025-12-31,SAFT,financial firm (SIC 6000-6799)
-1174169,Algonquin Power & Utilities Corp.,CA-ON,1626392000,,,,0,,,not a US location
+1174169,ALGONQUIN POWER & UTILITIES CORP.,CA-ON,1626392000,4911,Electric Services,,0,,AQN AGQPF AQNB,fewer than three 10-Ks for fiscal 2017-2019
 1175483,Drive Shack Inc.,US-TX,272064000,5810,Retail-Eating & Drinking Places,G,3,2021-12-31,,eligible
 1176334,MARTIN MIDSTREAM PARTNERS L.P.,US-TX,847118000,4924,Natural Gas Distribution,E,3,2025-12-31,MMLP,eligible
 1176948,Ares Management Corp,US-CA,1765438000,6282,Investment Advice,,3,2025-12-31,ARES ARES-PB,financial firm (SIC 6000-6799)
@@ -692,7 +692,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1196501,HMS HOLDINGS CORP,US-TX,626395000,7389,"Services-Business Services, NEC",I,3,2020-12-31,,eligible
 1201792,AMERICAN PUBLIC EDUCATION INC,US-WV,286270000,8200,Services-Educational Services,I,3,2025-12-31,APEI,eligible
 1207074,VIRTUSA CORP,US-MA,1312283000,7371,Services-Computer Programming Services,,3,2020-03-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1207179,Golar LNG Limited,BM-,448750000,,,,0,,,not a US location
+1207179,GOLAR LNG LTD,BM-,448750000,4400,Water Transportation,,0,,GLNG,fewer than three 10-Ks for fiscal 2017-2019
 1210677,FIRST ADVANTAGE CORP,US-GA,481767000,7374,Services-Computer Processing & Data Preparation,,0,2025-12-31,FA,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1211351,"RTW Retailwinds, Inc.",US-NY,826990000,5621,Retail-Women's Clothing Stores,G,3,2020-02-01,,eligible
 1212458,PROOFPOINT INC,US-CA,888190000,7374,Services-Computer Processing & Data Preparation,,3,2020-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
@@ -713,8 +713,8 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1267565,"COLLEGIUM PHARMACEUTICAL, INC",US-MA,296701000,2834,Pharmaceutical Preparations,D,3,2025-12-31,COLL,eligible
 1270073,"INTERCEPT PHARMACEUTICALS, INC.",US-NY,252002000,2834,Pharmaceutical Preparations,D,3,2022-12-31,,eligible
 1272830,VONAGE HOLDINGS CORP,US-NJ,1189346000,4813,Telephone Communications (No Radiotelephone),E,3,2021-12-31,,eligible
-1273441,GRAN TIERRA ENERGY INC.,CA-AB,570983000,,,,0,,,not a US location
-1273813,ASSURED GUARANTY LTD.,BM-,963000000,,,,0,,,not a US location
+1273441,GRAN TIERRA ENERGY INC.,CA-AB,570983000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,GTE,eligible
+1273813,ASSURED GUARANTY LTD,BM-,963000000,6351,Surety Insurance,,3,2025-12-31,AGO,financial firm (SIC 6000-6799)
 1273931,MONEYGRAM INTERNATIONAL INC,US-TX,1285100000,7389,"Services-Business Services, NEC",I,3,2022-12-31,,eligible
 1275014,"Ultra Clean Holdings, Inc.",US-CA,1066200000,3674,Semiconductors & Related Devices,,3,2025-12-26,UCTT,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1275158,NOODLES & Co,US-CO,462411000,5812,Retail-Eating  Places,G,4,2025-12-30,NDLS,eligible
@@ -742,11 +742,11 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1289490,Extra Space Storage Inc.,US-UT,1308454000,6798,Real Estate Investment Trusts,,3,2025-12-31,EXR,financial firm (SIC 6000-6799)
 1289790,Macquarie Infrastructure Corp,US-NY,1212000000,5172,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),F,3,2020-12-31,,eligible
 1289848,Huron Consulting Group Inc.,US-IL,965474000,8742,Services-Management Consulting Services,I,3,2025-12-31,HURN,eligible
-1289877,SFL Corporation Ltd.,BM-,458849000,,,,0,,,not a US location
+1289877,SFL Corp Ltd.,BM-,458849000,4412,Deep Sea Foreign Transportation of  Freight,,0,,SFL,fewer than three 10-Ks for fiscal 2017-2019
 1290677,"Turning Point Brands, Inc.",US-KY,361989000,2100,Tobacco Products,D,3,2025-12-31,TPB,eligible
 1290900,"Commercial Vehicle Group, Inc.",US-OH,901238000,3714,Motor Vehicle Parts & Accessories,D,3,2025-12-31,CVGI,eligible
 1294133,Inogen Inc,US-CA,361943000,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",D,3,2025-12-31,INGN,eligible
-1295484,"51job, Inc.",CN-,574568000,,,,0,,,not a US location
+1295484,"51JOB, INC.",CN-,574568000,7361,Services-Employment Agencies,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1295810,"Sunstone Hotel Investors, Inc.",US-CA,1115167000,7011,Hotels & Motels,I,3,2025-12-31,SHO SHO-PH SHO-PI,eligible
 1295947,Prestige Consumer Healthcare Inc.,US-NY,963010000,2834,Pharmaceutical Preparations,D,3,2026-03-31,PBH,eligible
 1296205,ZAGG Inc,US-UT,521922000,5900,Retail-Miscellaneous Retail,G,3,2019-12-31,,eligible
@@ -760,7 +760,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1304421,"Consolidated Communications Holdings, Inc.",US-IL,1336542000,4813,Telephone Communications (No Radiotelephone),E,3,2023-12-31,,eligible
 1305168,"ARC DOCUMENT SOLUTIONS, INC.",US-CA,382415000,7330,"Services-Mailing, Reproduction, Commercial Art & Photography",I,3,2023-12-31,,eligible
 1305323,Zovio Inc,US-AZ,417795000,8200,Services-Educational Services,I,3,2021-12-31,,eligible
-1308106,SEAPEAK LLC,CA-,601256000,,,,0,,,not a US location
+1308106,Seapeak LLC,CA-,601256000,4400,Water Transportation,,0,,SEAL-PA SEAL-PB,fewer than three 10-Ks for fiscal 2017-2019
 1308208,"UNIVERSAL LOGISTICS HOLDINGS, INC.",US-MI,1511998000,4213,Trucking (No Local),E,3,2025-12-31,ULH,eligible
 1308547,"Dolby Laboratories, Inc.",US-CA,1241620000,6794,Patent Owners & Lessors,,3,2026-09-25,DLB,financial firm (SIC 6000-6799)
 1308606,"SPIRIT REALTY CAPITAL, INC.",US-TX,516427000,6512,Opeators of  Nonresidential Buildings,,3,2022-12-31,,financial firm (SIC 6000-6799)
@@ -780,21 +780,21 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1322439,Eagle Bulk Shipping Inc.,US-CT,292377638,4412,Deep Sea Foreign Transportation of  Freight,E,3,2023-12-31,,eligible
 1324272,"Ruths Hospitality Group, Inc.",US-FL,468026000,5812,Retail-Eating  Places,G,3,2022-12-25,,eligible
 1324948,RBC Bearings INC,US-CT,727461000,3562,Ball & Roller Bearings,D,3,2026-03-28,RBC,eligible
-1325702,Magnachip Semiconductor Corporation,LU-,520671000,,,,0,,,not a US location
+1325702,MAGNACHIP SEMICONDUCTOR Corp,LU-,520671000,3674,Semiconductors & Related Devices,,3,2025-12-31,MX,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1326200,GENCO SHIPPING & TRADING LTD,US-NY,389496000,4412,Deep Sea Foreign Transportation of  Freight,E,3,2025-12-31,GNK,eligible
 1327068,"United States Oil Fund, LP",US-CA,484834984,6221,Commodity Contracts Brokers & Dealers,,3,2025-12-31,USO,financial firm (SIC 6000-6799)
 1327318,"TrueCar, Inc.",US-CA,335046000,7370,"Services-Computer Programming, Data Processing, Etc.",,3,2024-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1329394,Silicon Motion Technology CORP,US-CA,457253000,3674,Semiconductors & Related Devices,,0,,SIMO,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1333172,Navios Maritime Holdings Inc.,US-NY,482449000,4412,Deep Sea Foreign Transportation of  Freight,,0,,NMPGY NMPRY,fewer than three 10-Ks for fiscal 2017-2019
-1333274,MERCER INTERNATIONAL INC.,CA-BC,1624411000,,,,0,,,not a US location
+1333274,MERCER INTERNATIONAL INC.,CA-BC,1624411000,2611,Pulp Mills,D,3,2025-12-31,MERCQ,eligible
 1333493,"eHealth, Inc.",US-CA,506201000,6411,"Insurance Agents, Brokers & Service",,3,2025-12-31,EHTH,financial firm (SIC 6000-6799)
 1333835,Casa Systems Inc,US-MA,282297000,3663,Radio & Tv Broadcasting & Communications Equipment,D,3,2022-12-31,,eligible
 1334036,"Crocs, Inc.",US-CO,1230593000,3021,Rubber & Plastics Footwear,D,3,2025-12-31,CROX,eligible
 1336047,"Boardwalk Pipeline Partners, LP",US-TX,1295200000,4922,Natural Gas Transmission,E,3,2025-12-31,,eligible
-1337117,ITURAN LOCATION AND CONTROL LTD.,IL-,279332000,,,,0,,,not a US location
+1337117,Ituran Location & Control Ltd.,IL-,279332000,5065,"Wholesale-Electronic Parts & Equipment, NEC",,0,,ITRN,fewer than three 10-Ks for fiscal 2017-2019
 1337619,"ENVESTNET, INC.",US-IL,900127000,7389,"Services-Business Services, NEC",I,3,2023-12-31,,eligible
 1338749,POTLATCHDELTIC CORP,US-WA,827098000,6798,Real Estate Investment Trusts,,3,2024-12-31,,financial firm (SIC 6000-6799)
-1338940,Perion Network Ltd.,IL-,261450000,,,,0,,,not a US location
+1338940,Perion Network Ltd.,IL-,261450000,7371,Services-Computer Programming Services,,0,,PERI,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1339605,"H&E Equipment Services, Inc.",US-LA,1123761000,7350,Services-Miscellaneous Equipment Rental & Leasing,I,3,2024-12-31,,eligible
 1342287,General Finance CORP,US-CA,378206000,7359,"Services-Equipment Rental & Leasing, NEC",I,3,2020-06-30,,eligible
 1345016,YELP INC,US-CA,1014194000,7200,Services-Personal Services,I,3,2025-12-31,YELP,eligible
@@ -803,16 +803,16 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1349436,SANDRIDGE ENERGY INC,US-OK,266845000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,SD,eligible
 1350381,INNERWORKINGS INC,US-IL,1157834000,7389,"Services-Business Services, NEC",I,3,2019-12-31,,eligible
 1350593,"Mueller Water Products, Inc.",US-GA,968000000,3490,Miscellaneous Fabricated Metal Products,D,3,2026-09-30,MWA,eligible
-1351288,GW PHARMACEUTICALS PLC,GB-,311332000,,,,0,,,not a US location
+1351288,GW PHARMACEUTICALS PLC,GB-,311332000,2834,Pharmaceutical Preparations,,2,2020-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 1352081,Cardinal Ethanol LLC,US-IN,260669352,2860,Industrial Organic Chemicals,D,3,2023-09-30,,eligible
-1353970,China XD Plastics Co Ltd,-,1448204826,,,,0,,,not a US location
+1353970,China XD Plastics Co Ltd,-,1448204826,3086,Plastics Foam Products,D,3,2020-12-31,,eligible
 1354327,"PGT Innovations, Inc.",US-FL,744956000,3442,"Metal Doors, Sash, Frames, Moldings & Trim",D,3,2023-12-30,,eligible
 1355754,INSTRUCTURE INC,US-UT,258473000,7372,Services-Prepackaged Software,,3,2019-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1356104,"Mellanox Technologies, Ltd.",IL-CA,1330576000,,,,0,,,not a US location
+1356104,"Mellanox Technologies, Ltd.",IL-CA,1330576000,3674,Semiconductors & Related Devices,,3,2019-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1356576,"SUPERNUS PHARMACEUTICALS, INC.",US-MD,392755000,2834,Pharmaceutical Preparations,D,3,2025-12-31,,eligible
 1356949,Houston Wire & Cable CO,US-TX,338286000,5063,"Wholesale-Electrical Apparatus & Equipment, Wiring Supplies ",F,3,2020-12-31,,eligible
 1357204,"DUNKIN' BRANDS GROUP, INC.",US-MA,1370227000,5810,Retail-Eating & Drinking Places,G,3,2019-12-28,,eligible
-1357450,HOLLYSYS AUTOMATION TECHNOLOGIES LTD.,CN-,570341000,,,,0,,,not a US location
+1357450,"Hollysys Automation Technologies, Ltd.",CN-,570341000,3620,Electrical Industrial Apparatus,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1357874,PRECISION BIOSCIENCES INC,US-NC,1070000000,2836,"Biological Products, (No Diagnostic Substances)",,1,2025-12-31,DTIL,fewer than three 10-Ks for fiscal 2017-2019
 1360604,Healthcare Realty Trust Inc,US-AZ,692040000,6798,Real Estate Investment Trusts,,3,2025-12-31,HR,financial firm (SIC 6000-6799)
 1361113,VARONIS SYSTEMS INC,US-NY,254190000,7372,Services-Prepackaged Software,,3,2025-12-31,VRNS,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
@@ -830,9 +830,9 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1367644,Emergent BioSolutions Inc.,US-MD,1106000000,2834,Pharmaceutical Preparations,D,3,2025-12-31,EBS,eligible
 1368265,Clean Energy Fuels Corp.,US-CA,344065000,4932,Gas & Other Services Combined,E,3,2025-12-31,CLNE,eligible
 1368622,AeroVironment Inc,US-VA,367296000,3721,Aircraft,D,3,2026-04-30,AVAV,eligible
-1369241,DANAOS CORPORATION,GR-,447244000,,,,0,,,not a US location
-1369868,"China Biologic Products Holdings, Inc.",CN-,503744922,,,,0,,,not a US location
-1370416,WESTPORT FUEL SYSTEMS INC.,CA-BC,305338000,,,,0,,,not a US location
+1369241,Danaos Corp,GR-,447244000,4412,Deep Sea Foreign Transportation of  Freight,,0,,DAC,fewer than three 10-Ks for fiscal 2017-2019
+1369868,"China Biologic Products Holdings, Inc.",CN-,503744922,2836,"Biological Products, (No Diagnostic Substances)",,0,2016-12-31,,fewer than three 10-Ks for fiscal 2017-2019
+1370416,AETHERION TECHNOLOGIES INC.,CA-BC,305338000,3510,Engines & Turbines,,0,,AETR,fewer than three 10-Ks for fiscal 2017-2019
 1370450,"Willdan Group, Inc.",US-CA,443099000,8711,Services-Engineering Services,I,3,2026-01-02,WLDN,eligible
 1370637,ETSY INC,US-NY,818379000,7389,"Services-Business Services, NEC",I,3,2025-12-31,ETSY,eligible
 1370880,"Mandiant, Inc.",US-VA,331370000,3577,"Computer Peripheral Equipment, NEC",D,3,2021-12-31,,eligible
@@ -847,14 +847,14 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1378718,"Wesco Aircraft Holdings, Inc",US-CA,1696450000,5072,Wholesale-Hardware,F,3,2019-09-30,,eligible
 1378950,"CarParts.com, Inc.",US-CA,280657000,5531,Retail-Auto & Home Supply Stores,G,3,2026-01-03,PRTS,eligible
 1379041,"Employers Holdings, Inc.",US-NV,835900000,6331,"Fire, Marine & Casualty Insurance",,3,2025-12-31,EIG,financial firm (SIC 6000-6799)
-1382298,ALTERA INFRASTRUCTURE L.P.,GB-,1268000000,,,,0,,,not a US location
+1382298,Altera Infrastructure L.P.,GB-,1268000000,4400,Water Transportation,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1382821,Redfin Corp,US-WA,779796000,6531,Real Estate Agents & Managers (For Others),,3,2024-12-31,,financial firm (SIC 6000-6799)
 1384905,"RingCentral, Inc.",US-CA,902858000,7374,Services-Computer Processing & Data Preparation,,3,2025-12-31,RNG,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1385613,"Greenlight Capital Re, Ltd.",KY-,538153000,,,,0,,,not a US location
+1385613,"GREENLIGHT CAPITAL RE, LTD.",KY-,538153000,6331,"Fire, Marine & Casualty Insurance",,3,2025-12-31,GLRE,financial firm (SIC 6000-6799)
 1385867,Coupa Software Inc,US-CA,389719000,7372,Services-Prepackaged Software,,4,2022-01-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1386278,GREEN DOT CORP,US-TX,1108595000,6199,Finance Services,,3,2025-12-31,GDOT,financial firm (SIC 6000-6799)
-1386716,STAR BULK CARRIERS CORP.,GR-,821365000,,,,0,,,not a US location
-1387467,Alpha and Omega Semiconductor Limited,BM-,450920000,,,,0,,,not a US location
+1386716,Star Bulk Carriers Corp.,GR-,821365000,4412,Deep Sea Foreign Transportation of  Freight,,0,,SBLK,fewer than three 10-Ks for fiscal 2017-2019
+1387467,ALPHA & OMEGA SEMICONDUCTOR Ltd,BM-,450920000,3674,Semiconductors & Related Devices,,3,2026-06-30,AOSL,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1388430,"CAI International, Inc.",US-CA,298853000,7359,"Services-Equipment Rental & Leasing, NEC",I,3,2020-12-31,,eligible
 1389050,"Archrock, Inc.",US-TX,965485000,4922,Natural Gas Transmission,E,3,2025-12-31,AROC,eligible
 1392091,"Blueknight Energy Partners, L.P.",US-OK,308915000,4610,Pipe Lines (No Natural Gas),E,3,2021-12-31,,eligible
@@ -877,27 +877,27 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1405495,"InterDigital, Inc.",US-DE,318924000,6794,Patent Owners & Lessors,,3,2025-12-31,IDCC,financial firm (SIC 6000-6799)
 1406587,Forestar Group Inc.,US-TX,428300000,6500,Real Estate,,2,2026-09-30,FOR,financial firm (SIC 6000-6799)
 1406666,"CALIX, INC",US-CA,424330000,4899,"Communications Services, NEC",E,3,2025-12-31,CALX,eligible
-1407298,FLY LEASING LIMITED,IE-,575024000,,,,0,,,not a US location
+1407298,Fly Leasing Ltd,IE-,575024000,7350,Services-Miscellaneous Equipment Rental & Leasing,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1407623,RETAIL OPPORTUNITY INVESTMENTS CORP,US-CA,295040000,6798,Real Estate Investment Trusts,,3,2023-12-31,,financial firm (SIC 6000-6799)
 1408100,"Kennedy-Wilson Holdings, Inc.",US-CA,568800000,6500,Real Estate,,3,2025-12-31,,financial firm (SIC 6000-6799)
 1408198,MSCI Inc.,US-NY,1557796000,7389,"Services-Business Services, NEC",I,3,2025-12-31,MSCI,eligible
-1408710,FABRINET,KY-,1641836000,,,,0,,,not a US location
+1408710,Fabrinet,KY-,1641836000,3661,Telephone & Telegraph Apparatus,D,3,2026-06-26,FN,eligible
 1409171,Titan Machinery Inc.,US-ND,1305171000,5990,"Retail-Retail Stores, NEC",G,4,2026-01-31,TITN,eligible
 1409775,"BBVA USA Bancshares, Inc.",US-TX,791734000,6021,National Commercial Banks,,3,2020-12-31,,financial firm (SIC 6000-6799)
 1409970,"Happen, Inc.",US-CA,758607000,6141,Personal Credit Institutions,,3,2025-12-31,HAPN,financial firm (SIC 6000-6799)
 1410384,"Q2 Holdings, Inc.",US-TX,315484000,7372,Services-Prepackaged Software,,3,2025-12-31,QTWO,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1411688,"Container Store Group, Inc.",US-TX,915953000,5700,"Retail-Home Furniture, Furnishings & Equipment Stores",G,3,2024-03-30,,eligible
-1412100,"MAIDEN HOLDINGS, LTD.",BM-,576135000,,,,0,,,not a US location
-1413855,FANHUA INC.,CN-,532334000,,,,0,,,not a US location
+1412100,"Maiden Holdings, Ltd.",BM-,576135000,6331,"Fire, Marine & Casualty Insurance",,3,2024-12-31,MHLA MHNC,financial firm (SIC 6000-6799)
+1413855,AIFU Inc.,CN-,532334000,6411,"Insurance Agents, Brokers & Service",,0,,AIFU,financial firm (SIC 6000-6799)
 1415404,EchoStar CORP,US-CO,1886081000,4899,"Communications Services, NEC",E,3,2025-12-31,ECHO,eligible
-1415916,GOLAR LNG PARTNERS LP,BM-,299652000,,,,0,,,not a US location
+1415916,Golar LNG Partners LP,BM-,299652000,4400,Water Transportation,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1417398,"Hillenbrand, Inc.",US-IN,1807300000,3990,Miscellaneous Manufacturing Industries,D,3,2025-09-30,,eligible
 1418121,"Apple Hospitality REIT, Inc.",US-VA,1266597000,6798,Real Estate Investment Trusts,,3,2025-12-31,APLE,financial firm (SIC 6000-6799)
 1418819,Iridium Communications Inc.,US-VA,560444000,4899,"Communications Services, NEC",E,3,2025-12-31,IRDM,eligible
 1419242,ATLANTIC POWER CORP,US-MA,281600000,4900,"Electric, Gas & Sanitary Services",E,3,2020-12-31,,eligible
 1419554,Bone Biologics Corp,US-MA,1070000000,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",D,3,2025-12-31,BBLG,eligible
-1419612,"SOLAREDGE TECHNOLOGIES, INC.",IL-,1425660000,,,,0,,,not a US location
-1419945,TEEKAY TANKERS LTD.,BM-,943917000,,,,0,,,not a US location
+1419612,"SOLAREDGE TECHNOLOGIES, INC.",IL-,1425660000,3674,Semiconductors & Related Devices,,3,2025-12-31,SEDG,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
+1419945,TEEKAY TANKERS LTD.,BM-,943917000,4400,Water Transportation,,0,,TNK,fewer than three 10-Ks for fiscal 2017-2019
 1420302,"LogMeIn, Inc.",US-MA,1260385000,7372,Services-Prepackaged Software,,3,2019-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1423221,Quanex Building Products CORP,US-TX,893841000,3350,Rolling Drawing & Extruding of  Nonferrous Metals,D,3,2026-10-31,NX,eligible
 1423774,ZUORA INC,US-CA,276057000,7372,Services-Prepackaged Software,,2,2024-01-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
@@ -907,14 +907,14 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1428336,"HEALTHEQUITY, INC.",US-UT,531993000,7389,"Services-Business Services, NEC",I,4,2026-01-31,HQY,eligible
 1428439,"ROKU, INC",US-CA,1128921000,4841,Cable & Other Pay Television Services,E,3,2025-12-31,ROKU,eligible
 1428875,TERMINIX GLOBAL HOLDINGS INC,US-TN,1819000000,8741,Services-Management Services,I,3,2021-12-31,,eligible
-1430725,"Global Ship Lease, Inc.",GB-,261102000,,,,0,,,not a US location
+1430725,"Global Ship Lease, Inc.",GB-,261102000,4412,Deep Sea Foreign Transportation of  Freight,,0,,GSL GSL-PB,fewer than three 10-Ks for fiscal 2017-2019
 1433195,APPFOLIO INC,US-CA,256012000,7372,Services-Prepackaged Software,,3,2025-12-31,APPF,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1433642,Hamilton Lane INC,US-PA,274048000,6282,Investment Advice,,3,2026-03-31,HLNE,financial firm (SIC 6000-6799)
 1433660,JBT MAREL Corp,US-IL,1945700000,3550,Special Industry Machinery (No Metalworking Machinery),D,3,2025-12-31,JBTM,eligible
 1434588,"Grand Canyon Education, Inc.",US-AZ,778643000,8200,Services-Educational Services,I,3,2025-12-31,LOPE,eligible
 1434621,"LendingTree, Inc.",US-NC,1106603000,6163,Loan Brokers,,3,2025-12-31,TREE,financial firm (SIC 6000-6799)
 1436126,"Mistras Group, Inc.",US-NJ,748586000,8711,Services-Engineering Services,I,3,2025-12-31,MG,eligible
-1437260,NAVIOS MARITIME ACQUISITION CORPORATION,-,280117000,,,,0,,,not a US location
+1437260,Navios Maritime Acquisition Corp,-,280117000,4412,Deep Sea Foreign Transportation of  Freight,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1438133,TANDEM DIABETES CARE INC,US-CA,362305000,3841,Surgical & Medical Instruments & Apparatus,D,3,2025-12-31,TNDM,eligible
 1438731,ALJ REGIONAL HOLDINGS INC,US-NY,354997000,7389,"Services-Business Services, NEC",I,3,2021-09-30,,eligible
 1439288,Zurn Elkay Water Solutions Corp,US-WI,710100000,3560,General Industrial Machinery & Equipment,D,3,2025-12-31,ZWS,eligible
@@ -930,7 +930,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1447599,"FITBIT, INC.",US-CA,1434788000,3571,Electronic Computers,D,3,2019-12-31,,eligible
 1447669,TWILIO INC,US-CA,1134468000,7372,Services-Prepackaged Software,,3,2025-12-31,TWLO,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1448056,"NEW RELIC, INC.",US-CA,599510000,7372,Services-Prepackaged Software,,3,2023-03-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1448893,ESSENT GROUP LTD.,BM-,867567000,,,,0,,,not a US location
+1448893,Essent Group Ltd.,BM-,867567000,6351,Surety Insurance,,3,2025-12-31,ESNT,financial firm (SIC 6000-6799)
 1449488,CSI Compressco LP,US-TX,340093000,1389,"Oil & Gas Field Services, NEC",B,3,2023-12-31,,eligible
 1452857,STEEL PARTNERS HOLDINGS L.P.,US-NY,1561771000,3390,Miscellaneous Primary Metal Products,D,3,2024-12-31,,eligible
 1454938,Teads Holding Co.,US-NY,687333000,7370,"Services-Computer Programming, Data Processing, Etc.",,0,2025-12-31,TEAD,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
@@ -941,7 +941,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1459200,"Alarm.com Holdings, Inc.",US-VA,502363000,7372,Services-Prepackaged Software,,3,2025-12-31,ALRM,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1459417,"2U, LLC",US-MD,574671000,7372,Services-Prepackaged Software,,3,2023-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1460329,"Fluent, Inc.",US-NY,281684000,7310,Services-Advertising,I,3,2025-12-31,FLNT,eligible
-1462418,ALTISOURCE PORTFOLIO SOLUTIONS S.A.,LU-,648651000,,,,0,,,not a US location
+1462418,ALTISOURCE PORTFOLIO SOLUTIONS S.A.,LU-,648651000,7380,Services-Miscellaneous Business Services,I,3,2025-12-31,ASPS ASPSW ASPSZ,eligible
 1463101,"Enphase Energy, Inc.",US-CA,624333000,3674,Semiconductors & Related Devices,,3,2025-12-31,ENPH,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1463172,"Zendesk, Inc.",US-CA,816416000,7374,Services-Computer Processing & Data Preparation,,3,2021-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1464343,Atlanticus Holdings Corp,US-GA,455200000,6141,Personal Credit Institutions,,3,2025-12-31,ATLC ATLCL ATLCP ATLCZ,financial firm (SIC 6000-6799)
@@ -960,19 +960,19 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1472595,R1 RCM Holdco Inc.,US-UT,1186100000,8741,Services-Management Services,I,3,2021-12-31,,eligible
 1474098,Pebblebrook Hotel Trust,US-MD,1612213000,6798,Real Estate Investment Trusts,,3,2025-12-31,PEB PEB-PF PEB-PE PEB-PG PEB-PH,financial firm (SIC 6000-6799)
 1474432,"Everpure, Inc.",US-CA,1643440000,3572,Computer Storage Devices,D,3,2026-02-01,P,eligible
-1474627,"Newegg Commerce, Inc.",CA-,1533928000,,,,0,,,not a US location
+1474627,"Newegg Commerce, Inc.",CA-,1533928000,5990,"Retail-Retail Stores, NEC",,0,2012-12-31,NEGG,fewer than three 10-Ks for fiscal 2017-2019
 1475115,"Eventbrite, Inc.",US-CA,326801000,7370,"Services-Computer Programming, Data Processing, Etc.",,2,2025-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1476045,Chatham Lodging Trust,US-FL,328328000,6798,Real Estate Investment Trusts,,3,2025-12-31,CLDT CLDT-PA,financial firm (SIC 6000-6799)
 1476204,"Phillips Edison & Company, Inc.",US-OH,536706000,6798,Real Estate Investment Trusts,,3,2025-12-31,PECO,financial firm (SIC 6000-6799)
 1477333,"Cloudflare, Inc.",US-CA,287022000,7372,Services-Prepackaged Software,,1,2025-12-31,NET,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1477449,"Teladoc Health, Inc.",US-NY,553307000,8011,Services-Offices & Clinics of  Doctors of  Medicine,I,3,2025-12-31,TDOC,eligible
-1477641,DAQO NEW ENERGY CORP.,CN-,349991000,,,,0,,,not a US location
+1477641,DAQO NEW ENERGY CORP.,CN-,349991000,3674,Semiconductors & Related Devices,,0,,DQ,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1479094,"STAG Industrial, Inc.",US-MA,405950000,6798,Real Estate Investment Trusts,,3,2025-12-31,STAG,financial firm (SIC 6000-6799)
 1481832,PREFERRED APARTMENT COMMUNITIES INC,US-GA,470427000,6798,Real Estate Investment Trusts,,3,2021-12-31,,financial firm (SIC 6000-6799)
 1482430,"KBS Real Estate Investment Trust III, Inc.",US-CA,385272000,6798,Real Estate Investment Trusts,,3,2025-12-31,KBSR,financial firm (SIC 6000-6799)
 1482512,"Hudson Pacific Properties, Inc.",US-CA,818182000,6500,Real Estate,,3,2025-12-31,HPP HPP-PC,financial firm (SIC 6000-6799)
 1482981,"Vita Coco Company, Inc.",US-NY,283949000,2080,Beverages,,0,2025-12-31,COCO,fewer than three 10-Ks for fiscal 2017-2019
-1483994,H World Group Ltd,-,1611000000,,,,0,,,not a US location
+1483994,H World Group Ltd,-,1611000000,7011,Hotels & Motels,,0,,HTHT HWLDF,fewer than three 10-Ks for fiscal 2017-2019
 1486159,Chord Energy Corp,US-TX,1930797000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,CHRD,eligible
 1486957,"BWX Technologies, Inc.",US-VA,1894920000,3510,Engines & Turbines,D,3,2025-12-31,BWXT,eligible
 1487952,"Vishay Precision Group, Inc.",US-PA,283958000,3670,Electronic Components & Accessories,D,3,2025-12-31,VPG,eligible
@@ -980,11 +980,11 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1489096,"Thermon Group Holdings, Inc.",US-TX,383486000,3620,Electrical Industrial Apparatus,D,3,2026-03-31,,eligible
 1490892,CoreSite Realty Corp,US-CO,572727000,6798,Real Estate Investment Trusts,,3,2020-12-31,,financial firm (SIC 6000-6799)
 1492298,"Sabra Health Care REIT, Inc.",US-CA,661736000,6798,Real Estate Investment Trusts,,3,2025-12-31,SBRA,financial firm (SIC 6000-6799)
-1492426,HORIZON THERAPEUTICS PUBLIC LIMITED COMPANY,IE-,1300029000,,,,0,,,not a US location
-1492658,WRIGHT MEDICAL GROUP N.V.,NL-TN,920900000,,,,0,,,not a US location
+1492426,Horizon Therapeutics Public Ltd Co,IE-,1300029000,2834,Pharmaceutical Preparations,D,3,2022-12-31,,eligible
+1492658,Wright Medical Group N.V.,NL-TN,920900000,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",D,3,2019-12-29,,eligible
 1493594,"MACOM Technology Solutions Holdings, Inc.",US-MA,499708000,3674,Semiconductors & Related Devices,,3,2026-10-02,MTSI,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1494259,"CarGurus, Inc.",US-MA,588916000,7374,Services-Computer Processing & Data Preparation,,3,2025-12-31,CARG,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1494904,"GLOBAL INDEMNITY GROUP, LLC",PA-,604472000,,,,0,,,not a US location
+1494904,"Global Indemnity Group, LLC",PA-,604472000,6331,"Fire, Marine & Casualty Insurance",,3,2025-12-31,GBLI,financial firm (SIC 6000-6799)
 1495320,"Vera Bradley, Inc.",US-IN,495212000,3100,Leather & Leather Products,D,3,2026-01-31,VRA,eligible
 1495932,"AGNT, Inc.",US-WA,979937000,6531,Real Estate Agents & Managers (For Others),,3,2025-12-31,AGNT,financial firm (SIC 6000-6799)
 1496048,Brookfield Property REIT Inc.,US-NY,1563968000,6798,Real Estate Investment Trusts,,3,2020-12-31,,financial firm (SIC 6000-6799)
@@ -995,18 +995,18 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1498068,"American Renal Associates Holdings, Inc.",US-MA,822522000,8090,"Services-Misc Health & Allied Services, NEC",I,3,2019-12-31,,eligible
 1498547,"CIM GROUP, INC.",US-AZ,413356000,6798,Real Estate Investment Trusts,,3,2025-12-31,CMRF,financial firm (SIC 6000-6799)
 1498828,Howard Hughes Corp,US-TX,1300539000,6798,Real Estate Investment Trusts,,3,2025-12-31,,financial firm (SIC 6000-6799)
-1499543,Noah Holdings Ltd,CN-,490272000,,,,0,,,not a US location
+1499543,NOAH HOLDINGS LTD,CN-,490272000,6282,Investment Advice,,0,,NOAH,financial firm (SIC 6000-6799)
 1499717,"Staffing 360 Solutions, Inc.",US-NY,278478000,7363,Services-Help Supply Services,I,3,2023-12-30,,eligible
 1499832,"Townsquare Media, Inc.",US-NY,431408000,4832,Radio Broadcasting Stations,E,3,2025-12-31,TSQ,eligible
 1500217,"American Assets Trust, Inc.",US-CA,366741000,6798,Real Estate Investment Trusts,,3,2025-12-31,AAT,financial firm (SIC 6000-6799)
 1500435,"GoPro, Inc.",US-CA,1194651000,3861,Photographic Equipment & Supplies,D,3,2025-12-31,GPRO,eligible
-1503584,COSTAMARE INC.,MC-,478109000,,,,0,,,not a US location
+1503584,Costamare Inc.,MC-,478109000,4412,Deep Sea Foreign Transportation of  Freight,,0,,CMRE CMRE-PC CMRE-PB CMRE-PD,fewer than three 10-Ks for fiscal 2017-2019
 1503707,"NorthStar Healthcare Income, Inc.",US-NY,293178000,6798,Real Estate Investment Trusts,,3,2024-12-31,,financial firm (SIC 6000-6799)
-1504379,CAESARSTONE LTD.,IL-,545974000,,,,0,,,not a US location
+1504379,Caesarstone Ltd.,IL-,545974000,3281,Cut Stone & Stone Products,,0,,CSTE,fewer than three 10-Ks for fiscal 2017-2019
 1504776,Warby Parker Inc.,US-NY,370463000,3851,Ophthalmic Goods,,0,2025-12-31,WRBY,fewer than three 10-Ks for fiscal 2017-2019
 1506293,"PINTEREST, INC.",US-CA,1142761000,7370,"Services-Computer Programming, Data Processing, Etc.",,1,2025-12-31,PINS,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1507385,"VEREIT, Inc.",US-AZ,1238054000,6798,Real Estate Investment Trusts,,3,2020-12-31,,financial firm (SIC 6000-6799)
-1508475,"VNET Group, Inc.",-,544251000,,,,0,,,not a US location
+1508475,"VNET Group, Inc.",-,544251000,7370,"Services-Computer Programming, Data Processing, Etc.",,0,,VNET,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1509223,"Moatable, Inc.",US-AZ,332634000,7372,Services-Prepackaged Software,,0,2024-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1509589,"CIVITAS RESOURCES, INC.",US-CO,313220000,1311,Crude Petroleum & Natural Gas,B,3,2024-12-31,,eligible
 1509991,Kosmos Energy Ltd.,US-TX,1499416000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,KOS,eligible
@@ -1023,7 +1023,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1517396,STRATASYS LTD.,US-MN,636080000,3577,"Computer Peripheral Equipment, NEC",,0,,SSYS,fewer than three 10-Ks for fiscal 2017-2019
 1519401,Regional Management Corp.,US-SC,355713000,6141,Personal Credit Institutions,,3,2025-12-31,RM,financial firm (SIC 6000-6799)
 1520006,Matador Resources Co,US-TX,1026204000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,MTDR,eligible
-1520262,Alkermes plc.,IE-,1170947000,,,,0,,,not a US location
+1520262,Alkermes plc.,IE-,1170947000,2834,Pharmaceutical Preparations,D,3,2025-12-31,ALKS,eligible
 1521036,"Lantheus Holdings, Inc.",US-MA,347337000,2835,In Vitro & In Vivo Diagnostic Substances,D,3,2025-12-31,LNTH,eligible
 1522727,"USA Compression Partners, LP",US-TX,698365000,4922,Natural Gas Transmission,E,3,2025-12-31,USAC,eligible
 1524025,"TILLY'S, INC.",US-CA,619300000,5600,Retail-Apparel & Accessory Stores,G,3,2026-01-31,TLYS,eligible
@@ -1032,7 +1032,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1525769,"Dave & Buster's Entertainment, Inc.",US-TX,1354691000,5812,Retail-Eating  Places,G,3,2026-02-03,PLAY,eligible
 1526113,"Global Net Lease, Inc.",US-NY,306214000,6798,Real Estate Investment Trusts,,3,2025-12-31,GNL GNL-PA GNL-PB GNL-PD GNL-PE,financial firm (SIC 6000-6799)
 1526520,"TripAdvisor, Inc.",US-MA,1560000000,7370,"Services-Computer Programming, Data Processing, Etc.",,3,2025-12-31,TRIP,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1527636,Autohome Inc.,CN-,1209565000,,,,0,,,not a US location
+1527636,Autohome Inc.,CN-,1209565000,7374,Services-Computer Processing & Data Preparation,,0,,ATHM,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1528129,"Vital Energy, Inc.",US-OK,837281000,1311,Crude Petroleum & Natural Gas,B,3,2024-12-31,,eligible
 1528356,Genie Energy Ltd.,US-NJ,315291000,4931,Electric & Other Services Combined,E,3,2025-12-31,GNE,eligible
 1528396,"Guidewire Software, Inc.",US-CA,719514000,7372,Services-Prepackaged Software,,3,2026-07-31,GWRE,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
@@ -1047,7 +1047,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1534992,"Fiesta Restaurant Group, Inc.",US-TX,660943000,5812,Retail-Eating  Places,G,4,2023-01-01,,eligible
 1535379,"Cloudera, Inc.",US-CA,794191000,7372,Services-Prepackaged Software,,3,2021-01-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1535527,"CrowdStrike Holdings, Inc.",US-TX,481413000,7372,Services-Prepackaged Software,,1,2026-01-31,CRWD,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1537054,Gogo Inc.,CO-,308985000,,,,0,,,not a US location
+1537054,Gogo Inc.,CO-,308985000,4899,"Communications Services, NEC",E,3,2025-12-31,GOGO,eligible
 1538716,Oportun Financial Corp,US-CA,600148000,6199,Finance Services,,1,2025-12-31,OPRT,financial firm (SIC 6000-6799)
 1538990,STORE CAPITAL LLC,US-AZ,665714000,6798,Real Estate Investment Trusts,,3,2025-12-31,,financial firm (SIC 6000-6799)
 1540184,"Medallia, Inc.",US-CA,402463000,7370,"Services-Computer Programming, Data Processing, Etc.",,1,2021-01-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
@@ -1066,17 +1066,17 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1552800,"TILE SHOP HOLDINGS, INC.",US-MN,340351000,5700,"Retail-Home Furniture, Furnishings & Equipment Stores",G,3,2025-12-31,TTSH,eligible
 1553023,CyrusOne Holdco LLC,US-TX,981300000,6798,Real Estate Investment Trusts,,3,2021-12-31,,financial firm (SIC 6000-6799)
 1553079,"Empire State Realty OP, L.P.",US-NY,731343000,6798,Real Estate Investment Trusts,,3,2025-12-31,ESBA FISK OGCP,financial firm (SIC 6000-6799)
-1553467,SEADRILL PARTNERS LLC,GB-,750000000,,,,0,,,not a US location
+1553467,Seadrill Partners LLC,GB-,750000000,1381,Drilling Oil & Gas Wells,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1555082,EP Energy LLC,US-TX,820000000,1311,Crude Petroleum & Natural Gas,B,3,2019-12-31,,eligible
 1556739,"Thryv Holdings, Inc.",US-TX,1421374000,7310,Services-Advertising,,0,2025-12-31,THRY,fewer than three 10-Ks for fiscal 2017-2019
-1559865,"EVERTEC, Inc.",PR-,487374000,,,,0,,,not a US location
+1559865,"EVERTEC, Inc.",PR-,487374000,7374,Services-Computer Processing & Data Preparation,,3,2025-12-31,EVTC,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1560327,"Rapid7, Inc.",US-MA,326947000,7372,Services-Prepackaged Software,,3,2025-12-31,RPD,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1561032,"National Healthcare Properties, Inc.",US-NY,374914000,6798,Real Estate Investment Trusts,,3,2025-12-31,NHP,financial firm (SIC 6000-6799)
 1561387,"Benefytt Technologies, Inc.",US-FL,381808000,6411,"Insurance Agents, Brokers & Service",,3,2019-12-31,,financial firm (SIC 6000-6799)
 1561550,"Datadog, Inc.",US-NY,362780000,7372,Services-Prepackaged Software,,1,2025-12-31,DDOG,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1561660,Pattern Energy Group Inc.,US-CA,541000000,4911,Electric Services,E,3,2019-12-31,,eligible
 1562401,American Homes 4 Rent,US-NV,1143378000,6798,Real Estate Investment Trusts,,3,2025-12-31,AMH AMH-PG AMH-PH,financial firm (SIC 6000-6799)
-1564180,KNOT Offshore Partners LP,GB-,282561000,,,,0,,,not a US location
+1564180,KNOT Offshore Partners LP,GB-,282561000,4400,Water Transportation,,0,,KNOP,fewer than three 10-Ks for fiscal 2017-2019
 1564408,Snap Inc,US-CA,1715534000,7370,"Services-Computer Programming, Data Processing, Etc.",,3,2025-12-31,SNAP,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1564902,United Parks & Resorts Inc.,US-FL,1398244000,7990,Services-Miscellaneous Amusement & Recreation,I,3,2025-12-31,PRKS,eligible
 1566912,"Griffin-American Healthcare REIT III, Inc.",US-CA,1223116000,6798,Real Estate Investment Trusts,,3,2020-12-31,,financial firm (SIC 6000-6799)
@@ -1098,9 +1098,9 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1575311,Brookfield DTLA Fund Office Trust Investor Inc.,US-NY,317845000,6798,Real Estate Investment Trusts,,3,2022-12-31,,financial firm (SIC 6000-6799)
 1575828,EXPRO GROUP HOLDINGS N.V.,US-TX,810064000,1389,"Oil & Gas Field Services, NEC",B,3,2025-12-31,,eligible
 1575965,"Gaming & Leisure Properties, Inc.",US-PA,1153473000,6798,Real Estate Investment Trusts,,3,2025-12-31,GLPI,financial firm (SIC 6000-6799)
-1576018,SIRIUSPOINT LTD.,BM-,982600000,,,,0,,,not a US location
+1576018,SiriusPoint Ltd,BM-,982600000,6331,"Fire, Marine & Casualty Insurance",,3,2025-12-31,SPNT,financial firm (SIC 6000-6799)
 1576169,"Benefitfocus, Inc.",US-SC,295686000,7372,Services-Prepackaged Software,,3,2021-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1576789,WIX.COM LTD.,IL-,757667000,,,,0,,,not a US location
+1576789,Wix.com Ltd.,IL-,757667000,7370,"Services-Computer Programming, Data Processing, Etc.",,0,,WIX,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1576942,"Stitch Fix, Inc.",US-CA,1577558000,5961,Retail-Catalog & Mail-Order Houses,,2,2026-08-01,SFIX,fewer than three 10-Ks for fiscal 2017-2019
 1577368,"QTS Realty Trust, Inc.",US-KS,480818000,6798,Real Estate Investment Trusts,,3,2020-12-31,,financial firm (SIC 6000-6799)
 1577916,"Premier, Inc.",US-NC,1217638000,8741,Services-Management Services,I,3,2025-06-30,,eligible
@@ -1118,10 +1118,10 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1581068,Brixmor Property Group Inc.,US-NY,1168258000,6798,Real Estate Investment Trusts,,3,2025-12-31,BRX,financial firm (SIC 6000-6799)
 1581091,"RE/MAX Holdings, Inc.",US-CO,282293000,6531,Real Estate Agents & Managers (For Others),,3,2025-12-31,,financial firm (SIC 6000-6799)
 1581164,"Extended Stay America, Inc.",US-NC,1218219000,7011,Hotels & Motels,I,3,2020-12-31,,eligible
-1581804,NAVIGATOR HOLDINGS LTD.,GB-,301385000,,,,0,,,not a US location
+1581804,Navigator Holdings Ltd.,GB-,301385000,4412,Deep Sea Foreign Transportation of  Freight,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1582568,PBF Logistics LP,US-NJ,340212000,4610,Pipe Lines (No Natural Gas),E,3,2021-12-31,,eligible
 1582961,"DigitalOcean Holdings, Inc.",US-NY,254823000,7370,"Services-Computer Programming, Data Processing, Etc.",,0,2025-12-31,DOCN,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1583077,"Hospitality Investors Trust, Inc.",-,598656000,,,,0,,,not a US location
+1583077,"Hospitality Investors Trust, Inc.",-,598656000,6798,Real Estate Investment Trusts,,3,2020-12-31,,financial firm (SIC 6000-6799)
 1584423,"APX Group Holdings, Inc.",US-UT,1155981000,7374,Services-Computer Processing & Data Preparation,,3,2019-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1584952,EP Energy Corp,US-TX,820000000,1311,Crude Petroleum & Natural Gas,B,3,2019-12-31,,eligible
 1585521,"Zoom Communications, Inc.",US-CA,622658000,7370,"Services-Computer Programming, Data Processing, Etc.",,1,2026-01-31,ZM,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
@@ -1140,22 +1140,22 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1591698,Paylocity Holding Corp,US-IL,467633000,7372,Services-Prepackaged Software,,3,2026-06-30,PCTY,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1592057,"Enviva, LLC",US-MD,683568000,2400,Lumber & Wood Products (No Furniture),D,3,2023-12-31,,eligible
 1592386,"Virtu Financial, Inc.",US-NY,1517492000,6211,"Security Brokers, Dealers & Flotation Companies",,3,2025-12-31,VIRT,financial firm (SIC 6000-6799)
-1592560,TCTM KIDS IT EDUCATION INC.,-,294659000,,,,0,,,not a US location
+1592560,VisionSys AI Inc,-,294659000,8200,Services-Educational Services,,0,,VSA,fewer than three 10-Ks for fiscal 2017-2019
 1593195,Tribune Publishing Co,US-IL,945777000,2711,Newspapers: Publishing or  Publishing & Printing,D,3,2020-12-27,,eligible
 1593538,Navient LLC,US-VA,391000000,6211,"Security Brokers, Dealers & Flotation Companies",,3,2025-12-31,,financial firm (SIC 6000-6799)
 1593548,"PlayAGS, Inc.",US-NV,304714000,3990,Miscellaneous Manufacturing Industries,D,3,2024-12-31,,eligible
 1594109,GrubHub Inc.,US-IL,1312151000,7389,"Services-Business Services, NEC",I,3,2020-12-31,,eligible
 1594466,Pioneer PE Holding LLC,US-TX,1958814000,1311,Crude Petroleum & Natural Gas,B,3,2019-12-31,,eligible
 1594686,WASHINGTON PRIME GROUP INC.,US-OH,661484000,6798,Real Estate Investment Trusts,,3,2020-12-31,,financial firm (SIC 6000-6799)
-1594805,Shopify Inc.,CA-ON,1578173000,,,,0,,,not a US location
-1595761,WEIBO CORPORATION,CN-,1766914000,,,,0,,,not a US location
-1596856,Leju Holdings Ltd,CN-,692604955,,,,0,,,not a US location
+1594805,SHOPIFY INC.,CA-ON,1578173000,7372,Services-Prepackaged Software,,0,2025-12-31,SHOP,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
+1595761,WEIBO Corp,CN-,1766914000,7370,"Services-Computer Programming, Data Processing, Etc.",,0,,WB WEIBF,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
+1596856,Leju Holdings Ltd,CN-,692604955,6500,Real Estate,,0,,,financial firm (SIC 6000-6799)
 1596961,"RideNow Group, Inc.",US-TX,840629347,7371,Services-Computer Programming Services,,3,2025-12-31,RDNW,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1596993,DORIAN LPG LTD.,US-CT,333429998,4412,Deep Sea Foreign Transportation of  Freight,E,3,2026-03-31,LPG,eligible
-1597095,Tuniu Corp,CN-,327643000,,,,0,,,not a US location
+1597095,Tuniu Corp,CN-,327643000,4700,Transportation Services,,0,,TOUR,fewer than three 10-Ks for fiscal 2017-2019
 1597672,RAYONIER ADVANCED MATERIALS INC.,US-FL,1430948000,2611,Pulp Mills,D,3,2025-12-31,RYAM,eligible
-1597835,Cheetah Mobile Inc.,CN-,515340000,,,,0,,,not a US location
-1598110,CYBERARK SOFTWARE LTD.,IL-,433895000,,,,0,,,not a US location
+1597835,Cheetah Mobile Inc.,CN-,515340000,7372,Services-Prepackaged Software,,0,,CMCM,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
+1598110,CyberArk Software Ltd.,IL-,433895000,7372,Services-Prepackaged Software,,0,,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1598428,Metallus Inc.,US-OH,1208800000,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",D,3,2025-12-31,MTUS,eligible
 1598665,"Heritage Insurance Holdings, Inc.",US-FL,511305000,6331,"Fire, Marine & Casualty Insurance",,3,2025-12-31,HRTG,financial firm (SIC 6000-6799)
 1598674,Casper Sleep Inc.,US-NY,439258000,2510,Household Furniture,,1,2020-12-31,,fewer than three 10-Ks for fiscal 2017-2019
@@ -1164,7 +1164,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1600470,Montage Resources Corp,US-TX,634441000,1311,Crude Petroleum & Natural Gas,B,3,2019-12-31,,eligible
 1600626,Peakstone Realty Trust,US-CA,387108000,6798,Real Estate Investment Trusts,,3,2025-12-31,,financial firm (SIC 6000-6799)
 1601548,"V2X, Inc.",US-CO,1382525000,8744,Services-Facilities Support Management Services,I,3,2025-12-31,VVX,eligible
-1601669,Watford Holdings Ltd.,BM-,687365000,,,,0,,,not a US location
+1601669,Watford Holdings Ltd.,BM-,687365000,6331,"Fire, Marine & Casualty Insurance",,1,2020-12-31,,financial firm (SIC 6000-6799)
 1602065,"VNOM Sub, Inc.",US-TX,298283000,1311,Crude Petroleum & Natural Gas,B,3,2024-12-31,,eligible
 1603145,"XPLR Infrastructure, LP",US-FL,855000000,4911,Electric Services,E,3,2025-12-31,XIFR,eligible
 1604028,"ADVANCED DRAINAGE SYSTEMS, INC.",US-OH,1673805000,3086,Plastics Foam Products,D,3,2026-03-31,WMS,eligible
@@ -1194,31 +1194,31 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1614178,"Yext, Inc.",US-NY,298829000,7374,Services-Computer Processing & Data Preparation,,3,2026-01-31,YEXT,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1616000,"Xenia Hotels & Resorts, Inc.",US-FL,1149087000,7011,Hotels & Motels,I,3,2025-12-31,XHR,eligible
 1616318,Vista Outdoor Inc.,US-MN,1755871000,3480,"Ordnance & Accessories, (No Vehicles/Guided Missiles)",D,3,2024-03-31,,eligible
-1616533,"SMART GLOBAL HOLDINGS, INC.",KY-,1211999000,,,,0,,,not a US location
+1616533,"Penguin Solutions, Inc.",KY-,1211999000,3674,Semiconductors & Related Devices,,3,2026-08-28,PENG,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1617553,"ZIPRECRUITER, INC.",US-CA,429559000,7370,"Services-Computer Programming, Data Processing, Etc.",,0,2025-12-31,ZIP,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1617977,"Habit Restaurants, Inc.",US-CA,466059000,5812,Retail-Eating  Places,G,3,2019-12-31,,eligible
 1618563,National Storage Affiliates Trust,US-CO,387896000,6798,Real Estate Investment Trusts,,3,2025-12-31,,financial firm (SIC 6000-6799)
 1618732,"Nutanix, Inc.",US-CA,1236143000,7372,Services-Prepackaged Software,,3,2026-07-31,NTNX,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1619544,9F Inc.,CN-,635606000,,,,0,,,not a US location
+1619544,9F Inc.,CN-,635606000,6199,Finance Services,,0,,JFU,financial firm (SIC 6000-6799)
 1619954,"Inovalon Holdings, Inc.",US-MD,642410000,7374,Services-Computer Processing & Data Preparation,,3,2020-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1620179,"Exela Technologies, Inc.",US-TX,1562337000,7389,"Services-Business Services, NEC",I,3,2023-12-31,,eligible
 1620280,Uniti Group LLC,US-AR,1057611000,6798,Real Estate Investment Trusts,,3,2024-12-31,,financial firm (SIC 6000-6799)
-1620459,"JAMES RIVER GROUP HOLDINGS, LTD.",BM-,907125000,,,,0,,,not a US location
+1620459,"James River Group Holdings, Inc.",BM-,907125000,6331,"Fire, Marine & Casualty Insurance",,3,2025-12-31,JRVR,financial firm (SIC 6000-6799)
 1620533,Shake Shack Inc.,US-NY,594519000,5810,Retail-Eating & Drinking Places,G,3,2025-12-31,SHAK,eligible
 1621434,"Black Stone Minerals, L.P.",US-TX,492776000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,BSM,eligible
 1623925,Antero Midstream Corp,US-CO,792588000,4922,Natural Gas Transmission,E,3,2025-12-31,AM,eligible
 1624794,"CSW INDUSTRIALS, INC.",US-TX,385871000,2891,Adhesives & Sealants,D,3,2026-03-31,CSW,eligible
-1625414,Baozun Inc.,CN-,1045447000,,,,0,,,not a US location
+1625414,Baozun Inc.,CN-,1045447000,5961,Retail-Catalog & Mail-Order Houses,,0,,BZUN,fewer than three 10-Ks for fiscal 2017-2019
 1626115,PJT Partners Inc.,US-NY,717639000,6282,Investment Advice,,3,2025-12-31,PJT,financial firm (SIC 6000-6799)
 1627014,"Black Knight, Inc.",US-FL,1177200000,7372,Services-Prepackaged Software,,3,2022-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1627475,"UPWORK, INC",US-CA,300562000,7374,Services-Computer Processing & Data Preparation,,2,2025-12-31,UPWK,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1627857,"Sailpoint Technologies Holdings, Inc.",US-TX,288515000,7372,Services-Prepackaged Software,,3,2021-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1628908,"Evolent Health, Inc.",US-VA,846383000,8741,Services-Management Services,I,3,2025-12-31,EVH,eligible
 1630805,"Babcock & Wilcox Enterprises, Inc.",US-OH,859111000,3433,"Heating Equipment, Except Electric & Warm Air Furnaces",D,3,2025-12-31,BW BW-PA,eligible
-1631761,Yiren Digital Ltd.,CN-,1237724000,,,,0,,,not a US location
+1631761,Yiren Digital Ltd.,CN-,1237724000,6199,Finance Services,,0,,YRD,financial firm (SIC 6000-6799)
 1632127,"Cable One, Inc.",US-AZ,1167997000,4841,Cable & Other Pay Television Services,E,3,2025-12-31,CABO,eligible
 1632970,"American Healthcare REIT, Inc.",US-CA,1099078000,6798,Real Estate Investment Trusts,,3,2025-12-31,AHR,financial firm (SIC 6000-6799)
-1633441,Secoo Holding Limited,CN-,983306000,,,,0,,,not a US location
+1633441,Secoo Holding Ltd,CN-,983306000,5990,"Retail-Retail Stores, NEC",,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1633651,"Tallgrass Energy, LP",US-KS,868548000,4922,Natural Gas Transmission,E,3,2019-12-31,,eligible
 1633978,Lumentum Holdings Inc.,US-CA,1678600000,3669,"Communications Equipment, NEC",D,3,2026-06-27,LITE,eligible
 1634038,"ProSight Global, Inc.",US-NJ,878059000,6331,"Fire, Marine & Casualty Insurance",,1,2020-12-31,,financial firm (SIC 6000-6799)
@@ -1235,7 +1235,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1638290,"MasterCraft Boat Holdings, Inc.",US-TN,466381000,3730,Ship & Boat Building & Repairing,D,3,2026-06-30,MCFT,eligible
 1638833,"Surgery Partners, Inc.",US-TN,1831400000,8062,"Services-General Medical & Surgical Hospitals, NEC",I,3,2025-12-31,SGRY,eligible
 1639300,"Ollie's Bargain Outlet Holdings, Inc.",US-PA,1408199000,5331,Retail-Variety Stores,G,3,2026-01-31,OLLI,eligible
-1639691,LivaNova PLC,GB-,1084170000,,,,0,,,not a US location
+1639691,LivaNova PLC,GB-,1084170000,3845,Electromedical & Electrotherapeutic Apparatus,D,3,2025-12-31,LIVN,eligible
 1639825,"PELOTON INTERACTIVE, INC.",US-NY,915000000,3949,"Sporting & Athletic Goods, NEC",,0,2026-06-30,PTON,fewer than three 10-Ks for fiscal 2017-2019
 1640147,Snowflake Inc.,US-MT,264748000,7372,Services-Prepackaged Software,,0,2026-01-31,SNOW,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1641614,CPI Card Group Inc.,US-CO,278073000,2750,Commercial Printing,D,3,2025-12-31,PMTS,eligible
@@ -1245,9 +1245,9 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1644378,RMR GROUP INC.,US-MA,713368000,8742,Services-Management Consulting Services,I,3,2026-09-30,RMR,eligible
 1644406,"Hostess Brands, Inc.",US-KS,907675000,2050,Bakery Products,D,3,2022-12-31,,eligible
 1644440,GCP Applied Technologies Inc.,US-GA,1013500000,2800,Chemicals & Allied Products,D,3,2021-12-31,,eligible
-1644675,MIMECAST LIMITED,GB-,426963000,,,,0,,,not a US location
+1644675,Mimecast Ltd,GB-,426963000,7372,Services-Prepackaged Software,,2,2021-03-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1645070,Sterling Check Corp.,US-NY,497116000,7374,Services-Computer Processing & Data Preparation,,0,2023-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1645113,NovoCure Limited,JE-,351318000,,,,0,,,not a US location
+1645113,NovoCure Ltd,JE-,351318000,3841,Surgical & Medical Instruments & Apparatus,D,3,2025-12-31,NVCR,eligible
 1646228,At Home Group Inc.,US-TX,1365035000,5700,"Retail-Home Furniture, Furnishings & Equipment Stores",G,4,2021-01-30,,eligible
 1647088,WillScot Holdings Corp,US-AZ,1063665000,7350,Services-Miscellaneous Equipment Rental & Leasing,I,3,2025-12-31,WSC,eligible
 1647513,Noble Midstream Partners LP,US-TX,703801000,4610,Pipe Lines (No Natural Gas),E,3,2020-12-31,,eligible
@@ -1258,12 +1258,12 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1651052,Focus Financial Partners Inc.,US-NY,1218341000,6282,Investment Advice,,2,2022-12-31,,financial firm (SIC 6000-6799)
 1651094,"Elevate Credit, Inc.",US-TX,638873000,6199,Finance Services,,3,2021-12-31,,financial firm (SIC 6000-6799)
 1651235,"Acacia Communications, Inc.",US-MA,464663000,3674,Semiconductors & Related Devices,,3,2020-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1651308,"BEIGENE, LTD.",KY-,428212000,,,,0,,,not a US location
+1651308,BeOne Medicines Ltd.,KY-,428212000,2834,Pharmaceutical Preparations,D,3,2025-12-31,ONC BEIGF,eligible
 1651561,"Tabula Rasa HealthCare, Inc.",US-NJ,284707000,7389,"Services-Business Services, NEC",I,3,2022-12-31,,eligible
 1652133,Oasis Midstream Partners LP,US-TX,410191000,1381,Drilling Oil & Gas Wells,B,3,2020-12-31,,eligible
 1652362,"Infrastructure & Energy Alternatives, Inc.",US-IN,1459763000,6770,Blank Checks,,3,2021-12-31,,financial firm (SIC 6000-6799)
 1652535,"ICHOR HOLDINGS, LTD.",US-CA,620837000,3674,Semiconductors & Related Devices,,3,2025-12-26,ICHR,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1653242,The Bank of N.T. Butterfield & Son Limited,BM-,532628000,,,,0,,,not a US location
+1653242,Bank of N.T. Butterfield & Son Ltd,BM-,532628000,6029,"Commercial Banks, NEC",,0,,NTB,financial firm (SIC 6000-6799)
 1653477,Ingevity Corp,US-SC,1292900000,2800,Chemicals & Allied Products,D,3,2025-12-31,NGVT,eligible
 1653558,"Priority Technology Holdings, Inc.",US-GA,371854000,7389,"Services-Business Services, NEC",I,3,2025-12-31,PRTH PRTHU,eligible
 1653653,"Red Rock Resorts, Inc.",US-NV,1856534000,7011,Hotels & Motels,I,3,2025-12-31,RRR,eligible
@@ -1294,12 +1294,12 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1672013,Acushnet Holdings Corp.,US-MA,1681357000,3949,"Sporting & Athletic Goods, NEC",D,3,2025-12-31,GOLF,eligible
 1673985,AdvanSix Inc.,US-NJ,1297393000,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",D,3,2025-12-31,ASIX,eligible
 1674168,Hilton Grand Vacations Inc.,US-FL,1838000000,7000,"Hotels, Rooming Houses, Camps & Other Lodging Places",I,3,2025-12-31,HGV,eligible
-1674416,CRISPR THERAPEUTICS AG,CH-,289590000,,,,0,,,not a US location
+1674416,CRISPR Therapeutics AG,CH-,289590000,2836,"Biological Products, (No Diagnostic Substances)",D,3,2025-12-31,CRSP,eligible
 1675820,TiVo Corp,US-CA,668129000,6794,Patent Owners & Lessors,,3,2019-12-31,,financial firm (SIC 6000-6799)
 1678463,"Forterra, Inc.",US-TX,1529752000,3272,"Concrete Products, Except Block & Brick",D,3,2021-12-31,,eligible
 1679049,"International Seaways, Inc.",US-NY,366184000,4400,Water Transportation,E,3,2025-12-31,INSW,eligible
 1679268,"MAMMOTH ENERGY SERVICES, INC.",US-OK,625012000,1389,"Oil & Gas Field Services, NEC",B,3,2025-12-31,TUSK,eligible
-1679788,"Coinbase Global, Inc.",-,533735000,,,,0,,,not a US location
+1679788,"Coinbase Global, Inc.",-,533735000,6199,Finance Services,,0,2025-12-31,COIN,financial firm (SIC 6000-6799)
 1680873,HF Foods Group Inc.,US-NV,388162281,5140,Wholesale-Groceries & Related Products,F,3,2025-12-31,HFFG,eligible
 1681206,"NI Holdings, Inc.",US-ND,270779000,6331,"Fire, Marine & Casualty Insurance",,3,2025-12-31,NODK,financial firm (SIC 6000-6799)
 1681622,Varex Imaging Corp,US-UT,780600000,3679,"Electronic Components, NEC",D,3,2026-10-02,VREX,eligible
@@ -1315,12 +1315,12 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1690666,Xperi Corp,US-CA,280067000,3674,Semiconductors & Related Devices,,3,2019-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1690769,"Alta Mesa Resources, Inc. /DE",US-TX,500220000,1311,Crude Petroleum & Natural Gas,B,3,2019-12-31,,eligible
 1691303,"WARRIOR MET COAL, INC.",US-AL,1268309000,1220,Silver Ores,B,3,2025-12-31,HCC,eligible
-1692412,Playa Hotels & Resorts N.V.,NL-,636477000,,,,0,,,not a US location
-1692705,Qudian Inc.,CN-,1269792805,,,,0,,,not a US location
+1692412,Playa Hotels & Resorts N.V.,NL-,636477000,7011,Hotels & Motels,I,3,2024-12-31,,eligible
+1692705,High Templar Tech Ltd,CN-,1269792805,6199,Finance Services,,0,,HTT,financial firm (SIC 6000-6799)
 1693256,"Select Water Solutions, Inc.",US-TX,1291589000,1389,"Oil & Gas Field Services, NEC",B,3,2025-12-31,WTTR,eligible
 1693317,"Cheniere Corpus Christi Holdings, LLC",US-TX,1405000000,4924,Natural Gas Distribution,E,3,2025-12-31,,eligible
 1694028,Liberty Energy Inc.,US-CO,1990346000,1389,"Oil & Gas Field Services, NEC",B,3,2025-12-31,LBRT,eligible
-1696355,Bright Scholar Education Holdings Limited,GB-,358247000,,,,0,,,not a US location
+1696355,Bright Scholar Education Holdings Ltd,GB-,358247000,8200,Services-Educational Services,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1698113,"ID Auto, Inc.",US-NJ,287820277,7311,Services-Advertising Agencies,I,3,2022-12-31,,eligible
 1698990,Magnolia Oil & Gas Corp,US-TX,942156000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,MGY,eligible
 1698991,"Accel Entertainment, Inc.",US-IL,428696000,7900,Services-Amusement & Recreation Services,I,3,2025-12-31,ACEL,eligible
@@ -1330,7 +1330,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1701114,"Blue Apron Holdings, Inc.",US-NY,454868000,5961,Retail-Catalog & Mail-Order Houses,G,3,2022-12-31,,eligible
 1701732,Altair Engineering Inc.,US-MI,458915000,7372,Services-Prepackaged Software,,3,2024-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1702744,Simply Good Foods Co,US-CO,523758000,2000,Food and Kindred Products,D,3,2026-08-29,SMPL,eligible
-1703141,"Despegar.com, Corp.",AR-,524876000,,,,0,,,not a US location
+1703141,"Despegar.com, Corp.",AR-,524876000,4700,Transportation Services,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1703956,"Concrete Pumping Holdings, Inc.",US-CO,258565000,1700,Construction - Special Trade Contractors,,2,2025-10-31,BBCP,fewer than three 10-Ks for fiscal 2017-2019
 1704235,Quintana Energy Services Inc.,US-TX,484283000,1389,"Oil & Gas Field Services, NEC",B,3,2019-12-31,,eligible
 1704596,"EVO Payments, Inc.",US-GA,485778000,7389,"Services-Business Services, NEC",,2,2022-12-31,,fewer than three 10-Ks for fiscal 2017-2019
@@ -1343,7 +1343,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1707753,Elastic N.V.,US-CA,427620000,7372,Services-Prepackaged Software,,1,2026-04-30,ESTC,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1708035,Ecovyst Inc.,US-PA,532747000,2800,Chemicals & Allied Products,D,3,2025-12-31,ECVT,eligible
 1708055,Ribbon Communications Inc.,US-TX,563111000,7373,Services-Computer Integrated Systems Design,,3,2025-12-31,RBBN,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1708259,LexinFintech Holdings Ltd.,CN-,1523099000,,,,0,,,not a US location
+1708259,LexinFintech Holdings Ltd.,CN-,1523099000,6199,Finance Services,,0,,LX,financial firm (SIC 6000-6799)
 1709164,Hamilton Beach Brands Holding Co,US-VA,611786000,3634,Electric Housewares & Fans,D,3,2025-12-31,HBB,eligible
 1709682,"Custom Truck One Source, Inc.",US-MO,264035000,7359,"Services-Equipment Rental & Leasing, NEC",I,3,2025-12-31,CTOS,eligible
 1710155,"National Vision Holdings, Inc.",US-GA,1724331000,3851,Ophthalmic Goods,D,3,2026-01-03,EYE,eligible
@@ -1352,65 +1352,65 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1711291,CURO Group Holdings Corp.,US-KS,673246000,6199,Finance Services,,3,2022-12-31,,financial firm (SIC 6000-6799)
 1712189,Target Hospitality Corp.,US-TX,321096000,7000,"Hotels, Rooming Houses, Camps & Other Lodging Places",,2,2025-12-31,TH,fewer than three 10-Ks for fiscal 2017-2019
 1712923,"GreenSky, Inc.",US-GA,532622000,7389,"Services-Business Services, NEC",,2,2021-12-31,,fewer than three 10-Ks for fiscal 2017-2019
-1713334,STUDIO CITY INTERNATIONAL HOLDINGS LIMITED,HK-,626733000,,,,0,,,not a US location
+1713334,STUDIO CITY INTERNATIONAL HOLDINGS Ltd,HK-,626733000,7011,Hotels & Motels,,0,,MSC,fewer than three 10-Ks for fiscal 2017-2019
 1713683,"Zscaler, Inc.",US-CA,302836000,7371,Services-Computer Programming Services,,2,2026-07-31,ZS,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1713947,SOGOU INC.,CN-,1172252000,,,,0,,,not a US location
+1713947,SOGOU INC.,CN-,1172252000,7371,Services-Computer Programming Services,,0,,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1713952,"Vivint Smart Home, Inc.",US-UT,1151100000,7381,"Services-Detective, Guard & Armored Car Services",I,3,2022-12-31,,eligible
 1714174,Burford Capital Ltd,US-NY,534470000,6199,Finance Services,,0,2025-12-31,BUR,financial firm (SIC 6000-6799)
-1715497,Borr Drilling Limited,BM-,334100000,,,,0,,,not a US location
+1715497,Borr Drilling Ltd,BM-,334100000,1381,Drilling Oil & Gas Wells,,0,,BORR,fewer than three 10-Ks for fiscal 2017-2019
 1717547,"BrightSpire Capital, Inc.",US-NY,588602000,6798,Real Estate Investment Trusts,,3,2025-12-31,BRSP,financial firm (SIC 6000-6799)
 1718227,"Construction Partners, Inc.",US-AL,783238000,1600,Heavy Construction Other Than Bldg Const - Contractors,,2,2026-09-30,ROAD,fewer than three 10-Ks for fiscal 2017-2019
-1720446,ZEPP HEALTH CORP,CN-,834878000,,,,0,,,not a US location
+1720446,Zepp Health Corp,CN-,834878000,3571,Electronic Computers,,0,,ZEPP,fewer than three 10-Ks for fiscal 2017-2019
 1721386,Landsea Homes Corp,US-CA,630988000,1531,Operative Builders,,2,2024-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 1721741,"Lazydays Holdings, Inc.",US-FL,644912000,5500,Retail-Auto Dealers & Gasoline Stations,,2,2024-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 1722287,Covia Holdings Corp,US-OH,1595446000,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),,2,2019-12-31,,fewer than three 10-Ks for fiscal 2017-2019
-1722380,Meta Data Limited,HK-,558248000,,,,0,,,not a US location
+1722380,Meta Data Ltd,HK-,558248000,8200,Services-Educational Services,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1722438,"Doma Holdings, Inc.",US-CA,358085000,6361,Title Insurance,,0,2023-12-31,,financial firm (SIC 6000-6799)
 1723089,ChampionX Corp,US-TX,1131251000,3530,"Construction, Mining & Materials Handling Machinery & Equip",,2,2024-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 1723128,"Amneal Pharmaceuticals, Inc.",US-NJ,1626373000,2834,Pharmaceutical Preparations,D,3,2025-12-31,AMRX,eligible
-1723690,Bilibili Inc.,CN-,973588000,,,,0,,,not a US location
+1723690,Bilibili Inc.,CN-,973588000,7374,Services-Computer Processing & Data Preparation,,0,,BILI BLBLF,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1723866,"Select Interior Concepts, Inc.",US-GA,610373000,1520,General Bldg Contractors - Residential Bldgs,,2,2020-12-31,,fewer than three 10-Ks for fiscal 2017-2019
-1723935,Sunlands Technology Group,CN-,315134000,,,,0,,,not a US location
+1723935,Sunlands Technology Group,CN-,315134000,8200,Services-Educational Services,,0,,STG,fewer than three 10-Ks for fiscal 2017-2019
 1724570,DATTO HOLDING CORP.,US-CT,458752000,7372,Services-Prepackaged Software,,0,2021-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1724965,TALOS ENERGY INC.,US-TX,908064000,1311,Crude Petroleum & Natural Gas,,2,2025-12-31,TALO,fewer than three 10-Ks for fiscal 2017-2019
-1725033,X Financial,CN-,443570627,,,,0,,,not a US location
+1725033,X Financial,CN-,443570627,6199,Finance Services,,0,,XYF,financial firm (SIC 6000-6799)
 1725057,"Dayforce, Inc.",US-MN,824100000,7372,Services-Prepackaged Software,,2,2024-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1725255,AdaptHealth Corp.,US-PA,529644000,8082,Services-Home Health Care Services,,2,2025-12-31,AHCO,fewer than three 10-Ks for fiscal 2017-2019
 1725526,HighPoint Resources Corp,US-CO,452659000,1311,Crude Petroleum & Natural Gas,,2,2020-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 1725579,"Pluralsight, Inc.",US-UT,316910000,7370,"Services-Computer Programming, Data Processing, Etc.",,2,2020-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1726173,Biglari Holdings Inc.,US-TX,668838000,5812,Retail-Eating  Places,,2,2025-12-31,BH-A BH,fewer than three 10-Ks for fiscal 2017-2019
-1726189,Puxin Limited,CN-,445856000,,,,0,,,not a US location
+1726189,Puxin Ltd,CN-,445856000,8200,Services-Educational Services,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1727263,"Frontdoor, Inc.",US-TN,1365000000,7340,Services-To Dwellings & Other Buildings,,2,2025-12-31,FTDR,fewer than three 10-Ks for fiscal 2017-2019
-1728190,HUYA Inc.,CN-,1202921000,,,,0,,,not a US location
+1728190,HUYA Inc.,CN-,1202921000,7370,"Services-Computer Programming, Data Processing, Etc.",,0,,HUYA,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1728688,"i3 Verticals, Inc.",US-TN,376307000,7372,Services-Prepackaged Software,,2,2026-09-30,IIIV,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1731348,"TILRAY BRANDS, INC.",CA-ON,405326000,,,,0,,,not a US location
-1733186,"Veoneer, Inc.",SE-,1902000000,,,,0,,,not a US location
-1733298,Qutoutiao Inc.,CN-,800092017,,,,0,,,not a US location
+1731348,"Tilray Brands, Inc.",CA-ON,405326000,2833,Medicinal Chemicals & Botanical Products,,2,2026-05-31,TLRY,fewer than three 10-Ks for fiscal 2017-2019
+1733186,"Arriver Holdco, Inc.",SE-,1902000000,3714,Motor Vehicle Parts & Accessories,,2,2021-12-31,,fewer than three 10-Ks for fiscal 2017-2019
+1733298,Qutoutiao Inc.,CN-,800092017,7370,"Services-Computer Programming, Data Processing, Etc.",,0,,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1733998,Northwest Natural Holding Co,US-OR,755987000,4924,Natural Gas Distribution,,2,2025-12-31,NWN,fewer than three 10-Ks for fiscal 2017-2019
-1734107,SOHU.COM LIMITED,CN-,673803000,,,,0,,,not a US location
+1734107,Sohu.com Ltd,CN-,673803000,7374,Services-Computer Processing & Data Preparation,,0,,SOHU,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1734722,"UiPath, Inc.",US-NY,336156000,7372,Services-Prepackaged Software,,0,2026-01-31,PATH,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1734902,Weidai Ltd.,CN-,482273000,,,,0,,,not a US location
+1734902,Weidai Ltd.,CN-,482273000,6199,Finance Services,,0,,,financial firm (SIC 6000-6799)
 1735803,"Apria, Inc.",US-IN,1088875000,8082,Services-Home Health Care Services,,0,2021-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 1735828,Legacy Reserves Inc.,US-TX,416475000,1311,Crude Petroleum & Natural Gas,,2,2019-12-31,,fewer than three 10-Ks for fiscal 2017-2019
-1736541,NIO Inc.,CN-,1123978000,,,,0,,,not a US location
+1736541,NIO Inc.,CN-,1123978000,3711,Motor Vehicles & Passenger Car Bodies,,0,,NIO NIOIF,fewer than three 10-Ks for fiscal 2017-2019
 1736946,"Arlo Technologies, Inc.",US-CA,370007000,7381,"Services-Detective, Guard & Armored Car Services",,2,2025-12-31,ARLO,fewer than three 10-Ks for fiscal 2017-2019
 1737204,"Riviera Resources, Inc.",US-TX,479779000,1311,Crude Petroleum & Natural Gas,,2,2019-12-31,,fewer than three 10-Ks for fiscal 2017-2019
-1737706,SEADRILL LIMITED,-,1254000000,,,,0,,,not a US location
+1737706,SEADRILL Ltd,-,1254000000,1381,Drilling Oil & Gas Wells,,0,2025-12-31,SDRL,fewer than three 10-Ks for fiscal 2017-2019
 1738177,Cambium Networks Corp,US-IL,267028000,3663,Radio & Tv Broadcasting & Communications Equipment,,1,2025-12-31,CMBMF,fewer than three 10-Ks for fiscal 2017-2019
 1738827,"KLX Energy Services Holdings, Inc.",US-TX,544000000,1389,"Oil & Gas Field Services, NEC",,2,2025-12-31,KLXE,fewer than three 10-Ks for fiscal 2017-2019
-1738906,"111, Inc.",CN-,567677000,,,,0,,,not a US location
+1738906,"111, Inc.",CN-,567677000,5912,Retail-Drug Stores and Proprietary Stores,,0,,YI,fewer than three 10-Ks for fiscal 2017-2019
 1739445,"Arcosa, Inc.",US-TX,1736900000,3440,Fabricated Structural Metal Products,,2,2025-12-31,ACA,fewer than three 10-Ks for fiscal 2017-2019
 1739566,"Utz Brands, Inc.",US-PA,768228000,2090,Miscellaneous Food Preparations & Kindred Products,,2,2025-12-28,UTZ,fewer than three 10-Ks for fiscal 2017-2019
 1739936,MOMENTIVE GLOBAL INC.,US-CA,307421000,7370,"Services-Computer Programming, Data Processing, Etc.",,2,2022-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1739942,SolarWinds Corp,US-TX,669103000,7372,Services-Prepackaged Software,,2,2024-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1741530,"Qifu Technology, Inc.",CN-,1324348000,,,,0,,,not a US location
-1742770,"Viomi Technology Co., Ltd",CN-,667573000,,,,0,,,not a US location
+1741530,"Qfin Holdings, Inc.",CN-,1324348000,6199,Finance Services,,0,,QFIN QFNHF,financial firm (SIC 6000-6799)
+1742770,"Viomi Technology Co., Ltd",CN-,667573000,3630,Household Appliances,,0,,VIOT,fewer than three 10-Ks for fiscal 2017-2019
 1742924,Livent Corp.,US-PA,388400000,2800,Chemicals & Allied Products,,2,2022-12-31,,fewer than three 10-Ks for fiscal 2017-2019
-1743102,Jiayin Group Inc.,CN-,320345000,,,,0,,,not a US location
+1743102,Jiayin Group Inc.,CN-,320345000,6199,Finance Services,,0,,JFIN,financial firm (SIC 6000-6799)
 1743759,"Corsair Gaming, Inc.",US-CA,1097174000,3577,"Computer Peripheral Equipment, NEC",,0,2025-12-31,CRSR,fewer than three 10-Ks for fiscal 2017-2019
 1743907,"Sun Country Airlines Holdings, LLC",US-MN,701384000,4512,"Air Transportation, Scheduled",,0,2025-12-31,,fewer than three 10-Ks for fiscal 2017-2019
-1744781,Niu Technologies,CN-,298240268,,,,0,,,not a US location
-1744894,"SIRIUS INTERNATIONAL INSURANCE GROUP, LTD.",BM-,1720100000,,,,0,,,not a US location
+1744781,Niu Technologies,CN-,298240268,3711,Motor Vehicles & Passenger Car Bodies,,0,,NIU,fewer than three 10-Ks for fiscal 2017-2019
+1744894,"Sirius International Insurance Group, Ltd.",BM-,1720100000,6331,"Fire, Marine & Casualty Insurance",,2,2019-12-31,,financial firm (SIC 6000-6799)
 1745041,"IAA, Inc.",US-IL,1436800000,5500,Retail-Auto Dealers & Gasoline Stations,,1,2023-01-01,,fewer than three 10-Ks for fiscal 2017-2019
 1746618,"Revolve Group, Inc.",US-CA,600993000,5961,Retail-Catalog & Mail-Order Houses,,1,2025-12-31,RVLV,fewer than three 10-Ks for fiscal 2017-2019
 1747009,Midstream Co LLC,US-PA,1630242000,4922,Natural Gas Transmission,,2,2023-12-31,,fewer than three 10-Ks for fiscal 2017-2019
@@ -1419,7 +1419,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1748773,RATTLER MIDSTREAM LP,US-TX,447673000,4922,Natural Gas Transmission,,1,2021-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 1748824,Acadian Asset Management Inc.,US-MA,807000000,6282,Investment Advice,,1,2025-12-31,AAMI,financial firm (SIC 6000-6799)
 1749704,"AGILITI, INC. \DE",US-MN,613073000,7350,Services-Miscellaneous Equipment Rental & Leasing,,1,2023-12-31,,fewer than three 10-Ks for fiscal 2017-2019
-1750593,Fangdd Network Group Ltd.,-,517027000,,,,0,,,not a US location
+1750593,Fangdd Network Group Ltd.,-,517027000,6500,Real Estate,,0,,DUO,financial firm (SIC 6000-6799)
 1751008,AppLovin Corp,US-CA,994104000,7370,"Services-Computer Programming, Data Processing, Etc.",,0,2025-12-31,APP,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1751143,"ATLAS TECHNICAL CONSULTANTS, INC.",US-TX,471047000,8742,Services-Management Consulting Services,,2,2022-12-30,,fewer than three 10-Ks for fiscal 2017-2019
 1752474,KLDiscovery Inc.,US-MN,312100000,7370,"Services-Computer Programming, Data Processing, Etc.",,2,2023-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
@@ -1428,21 +1428,21 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1754170,AerSale Corp,US-FL,304201000,5080,"Wholesale-Machinery, Equipment & Supplies",,1,2025-12-31,ASLE,fewer than three 10-Ks for fiscal 2017-2019
 1754195,Trulieve Cannabis Corp.,US-FL,252819000,2833,Medicinal Chemicals & Botanical Products,,0,2025-12-31,TRLV,fewer than three 10-Ks for fiscal 2017-2019
 1758730,Tradeweb Markets Inc.,US-NY,775566000,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",,1,2025-12-31,TW,financial firm (SIC 6000-6799)
-1758736,Molecular Data Inc.,CN-,1897112000,,,,0,,,not a US location
-1759614,Yunji Inc.,CN-,1676581000,,,,0,,,not a US location
+1758736,Molecular Data Inc.,CN-,1897112000,7389,"Services-Business Services, NEC",,0,,,fewer than three 10-Ks for fiscal 2017-2019
+1759614,Yunji Inc.,CN-,1676581000,5990,"Retail-Retail Stores, NEC",,0,,YJ,fewer than three 10-Ks for fiscal 2017-2019
 1759655,"Privia Health Group, Inc.",US-VA,786360000,8000,Services-Health Services,,0,2025-12-31,PRVA,fewer than three 10-Ks for fiscal 2017-2019
 1759824,ALTA EQUIPMENT GROUP INC.,US-MI,557400000,5084,Wholesale-Industrial Machinery & Equipment,,1,2025-12-31,ALTG ALTG-PA,fewer than three 10-Ks for fiscal 2017-2019
 1760717,SciPlay Corp,US-NV,465800000,7374,Services-Computer Processing & Data Preparation,,1,2022-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1761940,Diamond S Shipping Inc.,US-CT,579784000,4700,Transportation Services,,1,2020-12-31,,fewer than three 10-Ks for fiscal 2017-2019
-1762417,DouYu International Holdings Limited,CN-,1041145646,,,,0,,,not a US location
-1763197,ECMOHO Ltd,CN-,329479916,,,,0,,,not a US location
-1764046,CLARIVATE PLC,GB-,974345000,,,,0,,,not a US location
+1762417,DouYu International Holdings Ltd,CN-,1041145646,7370,"Services-Computer Programming, Data Processing, Etc.",,0,,DOYU,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
+1763197,ECMOHO Ltd,CN-,329479916,5961,Retail-Catalog & Mail-Order Houses,,0,,,fewer than three 10-Ks for fiscal 2017-2019
+1764046,CLARIVATE PLC,GB-,974345000,7374,Services-Computer Processing & Data Preparation,,1,2025-12-31,CLVT,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1764925,"Slack Technologies, Inc.",US-CA,630422000,7372,Services-Prepackaged Software,,1,2021-01-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1766368,"Mayville Engineering Company, Inc.",US-WI,519704000,3460,Metal Forgings & Stampings,,1,2025-12-31,MEC,fewer than three 10-Ks for fiscal 2017-2019
 1766400,"Pennant Group, Inc.",US-ID,338531000,8000,Services-Health Services,,1,2025-12-31,PNTG,fewer than three 10-Ks for fiscal 2017-2019
 1766682,CCF Holdings LLC,US-OH,334861000,6199,Finance Services,,1,2019-12-31,,financial firm (SIC 6000-6799)
-1767582,Luckin Coffee Inc.,-,434505000,,,,0,,,not a US location
-1768259,Gaotu Techedu Inc.,CN-,303780000,,,,0,,,not a US location
+1767582,Luckin Coffee Inc.,-,434505000,5810,Retail-Eating & Drinking Places,,0,,LKNCY,fewer than three 10-Ks for fiscal 2017-2019
+1768259,Gaotu Techedu Inc.,CN-,303780000,8200,Services-Educational Services,,0,,GOTU,fewer than three 10-Ks for fiscal 2017-2019
 1768267,Cerence Inc.,US-MA,303315000,7372,Services-Prepackaged Software,,1,2026-09-30,CRNC,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1772016,"BELLRING BRANDS, INC.",US-MO,854400000,2000,Food and Kindred Products,,1,2026-09-30,BRBR,fewer than three 10-Ks for fiscal 2017-2019
 1772757,DraftKings Holdings Inc.,US-MA,323410000,7990,Services-Miscellaneous Amusement & Recreation,,1,2021-12-31,,fewer than three 10-Ks for fiscal 2017-2019
@@ -1456,7 +1456,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1783398,UWM Holdings Corp,US-MI,1278420000,6162,Mortgage Bankers & Loan Correspondents,,1,2025-12-31,UWMC,financial firm (SIC 6000-6799)
 1783400,"US Ecology, Inc.",US-ID,685509000,4953,Refuse Systems,,1,2021-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 1783879,"Robinhood Markets, Inc.",US-CA,277533000,6211,"Security Brokers, Dealers & Flotation Companies",,0,2025-12-31,HOOD,financial firm (SIC 6000-6799)
-1785154,Phoenix Tree Holdings Ltd,CN-,1024029000,,,,0,,,not a US location
+1785154,Phoenix Tree Holdings Ltd,CN-,1024029000,6513,Operators of  Apartment Buildings,,0,,,financial firm (SIC 6000-6799)
 1788882,"Root, Inc.",US-OH,290200000,6331,"Fire, Marine & Casualty Insurance",,0,2025-12-31,ROOT,financial firm (SIC 6000-6799)
 1789832,Hess Midstream LP,US-TX,848300000,1311,Crude Petroleum & Natural Gas,,1,2025-12-31,HESM,fewer than three 10-Ks for fiscal 2017-2019
 1789940,"First Watch Restaurant Group, Inc.",US-FL,436373000,5812,Retail-Eating  Places,,0,2025-12-28,FWRG,fewer than three 10-Ks for fiscal 2017-2019
@@ -1466,7 +1466,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1794515,ZoomInfo Technologies Inc.,US-WA,293300000,7372,Services-Prepackaged Software,,0,2025-12-31,GTM,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1794669,"Shift4 Payments, Inc.",US-PA,731400000,7389,"Services-Business Services, NEC",,0,2025-12-31,FOUR FOUR-PA,fewer than three 10-Ks for fiscal 2017-2019
 1794783,"SelectQuote, Inc.",US-KS,337469000,6411,"Insurance Agents, Brokers & Service",,0,2026-06-30,SLQT,financial firm (SIC 6000-6799)
-1794846,ATLAS CORP.,GB-,1131500000,,,,0,,,not a US location
+1794846,Atlas Corp.,GB-,1131500000,4412,Deep Sea Foreign Transportation of  Freight,,0,,,fewer than three 10-Ks for fiscal 2017-2019
 1795250,Sphere Entertainment Co.,US-NY,1048909000,7900,Services-Amusement & Recreation Services,,0,2025-12-31,SPHR,fewer than three 10-Ks for fiscal 2017-2019
 1796022,StepStone Group Inc.,US-NY,446611000,6282,Investment Advice,,0,2026-03-31,STEP,financial firm (SIC 6000-6799)
 1796209,APi Group Corp,US-MN,985000000,7340,Services-To Dwellings & Other Buildings,,0,2025-12-31,APG,fewer than three 10-Ks for fiscal 2017-2019
@@ -1504,12 +1504,12 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1822492,Hillman Solutions Corp.,US-OH,1214362000,3420,"Cutlery, Handtools & General Hardware",,0,2025-12-27,HLMN,fewer than three 10-Ks for fiscal 2017-2019
 1822928,Holley Inc.,US-KY,368663000,3714,Motor Vehicle Parts & Accessories,,0,2025-12-31,HLLY,fewer than three 10-Ks for fiscal 2017-2019
 1823529,"Enact Holdings, Inc.",US-NC,978853000,6411,"Insurance Agents, Brokers & Service",,0,2025-12-31,ACT,financial firm (SIC 6000-6799)
-1824814,Cognyte Software Ltd.,IL-,457109000,,,,0,,,not a US location
+1824814,Cognyte Software Ltd.,IL-,457109000,7372,Services-Prepackaged Software,,0,,CGNT,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1825024,Offerpad Solutions Inc.,US-AZ,1075882000,6531,Real Estate Agents & Managers (For Others),,0,2025-12-31,OPAD,financial firm (SIC 6000-6799)
 1825088,"Dream Finders Homes, Inc.",US-FL,744292323,1531,Operative Builders,,0,2025-12-31,DFH,fewer than three 10-Ks for fiscal 2017-2019
 1826889,"Beachbody Company, Inc.",US-CA,755779000,5960,Retail-Nonstore Retailers,,0,2025-12-31,BODI BODYW,fewer than three 10-Ks for fiscal 2017-2019
 1827075,CVENT HOLDING CORP.,US-VA,567604000,7372,Services-Prepackaged Software,,0,2022-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
-1828016,PLAYTIKA HOLDING CORP.,IL-,1887600000,,,,0,,,not a US location
+1828016,Playtika Holding Corp.,IL-,1887600000,7374,Services-Computer Processing & Data Preparation,,0,2025-12-31,PLTK,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1828182,"Signify Health, Inc.",US-CT,501800000,8082,Services-Home Health Care Services,,0,2022-12-31,,fewer than three 10-Ks for fiscal 2017-2019
 1828443,Ortho Clinical Diagnostics Holdings plc,US-NJ,1801500000,2835,In Vitro & In Vivo Diagnostic Substances,,0,2022-01-02,,fewer than three 10-Ks for fiscal 2017-2019
 1828937,Finance of America Companies Inc.,US-TX,891525000,6162,Mortgage Bankers & Loan Correspondents,,0,2025-12-31,FOA,financial firm (SIC 6000-6799)
@@ -1521,7 +1521,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1832332,"Aveanna Healthcare Holdings, Inc.",US-GA,1384065000,8082,Services-Home Health Care Services,,0,2026-01-03,AVAH,fewer than three 10-Ks for fiscal 2017-2019
 1832466,"Alignment Healthcare, Inc.",US-CA,756961000,6324,Hospital & Medical Service Plans,,0,2025-12-31,ALHC,financial firm (SIC 6000-6799)
 1833197,"Latham Group, Inc.",US-NY,317975000,3089,"Plastics Products, NEC",,0,2025-12-31,SWIM,fewer than three 10-Ks for fiscal 2017-2019
-1833835,PAYSAFE LIMITED,GB-,1418140000,,,,0,,,not a US location
+1833835,Paysafe Ltd,GB-,1418140000,7389,"Services-Business Services, NEC",,0,,PSFE,fewer than three 10-Ks for fiscal 2017-2019
 1834488,"N-able, Inc.",US-MA,263518000,7372,Services-Prepackaged Software,,0,2025-12-31,NABL,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1834622,"Hayward Holdings, Inc.",US-NJ,733445000,3580,Refrigeration & Service Industry Machinery,,0,2025-12-31,HAYW,fewer than three 10-Ks for fiscal 2017-2019
 1835591,Vizio Holding Corp.,US-CA,1836800000,3651,Household Audio & Video Equipment,,0,2023-12-31,,fewer than three 10-Ks for fiscal 2017-2019
@@ -1530,7 +1530,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1841804,"INSTRUCTURE HOLDINGS, INC.",US-UT,258473000,7372,Services-Prepackaged Software,,0,2023-12-31,,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1842022,"DT Midstream, Inc.",US-MI,504000000,4922,Natural Gas Transmission,,0,2025-12-31,DTM,fewer than three 10-Ks for fiscal 2017-2019
 1845815,Payoneer Global Inc.,US-NY,317750000,7389,"Services-Business Services, NEC",,0,2025-12-31,PAYO,fewer than three 10-Ks for fiscal 2017-2019
-1846510,Membership Collective Group Inc.,GB-,642035000,,,,0,,,not a US location
+1846510,Soho House & Co Inc.,GB-,642035000,7011,Hotels & Motels,,0,2024-12-29,,fewer than three 10-Ks for fiscal 2017-2019
 1849253,"RYAN SPECIALTY HOLDINGS, INC.",US-IL,765111000,6411,"Insurance Agents, Brokers & Service",,0,2025-12-31,RYAN,financial firm (SIC 6000-6799)
 1851003,Zeta Global Holdings Corp.,US-NY,306051000,7372,Services-Prepackaged Software,,0,2025-12-31,ZETA,"AI or semiconductor vendor (SIC 3674, 7370-7379)"
 1853513,"Mister Car Wash, Inc.",US-AZ,629528000,7500,"Services-Automotive Repair, Services & Parking",,0,2025-12-31,,fewer than three 10-Ks for fiscal 2017-2019

@@ -151,6 +151,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 704532,ONTO INNOVATION INC.,US-MA,305896000,3829,"Measuring & Controlling Devices, NEC",D,3,2026-01-03,ONTO,eligible
 711377,NEOGEN CORP,US-MI,418170000,2835,In Vitro & In Vivo Diagnostic Substances,D,3,2026-05-31,NEOG,eligible
 712034,ACCO BRANDS Corp,US-IL,1955700000,2780,"Blankbooks, Looseleaf Binders & Bookbindg & Relatd Work",D,3,2025-12-31,ACCO,eligible
+714284,"SORL Auto Parts, Inc.",CN-,540188479,3714,Motor Vehicle Parts & Accessories,D,3,2019-12-31,,eligible
 715787,INTERFACE INC,US-GA,1343029000,2273,Carpets & Rugs,D,4,2025-12-28,TILE,eligible
 716133,CINCINNATI BELL INC,US-OH,1536700000,4813,Telephone Communications (No Radiotelephone),E,3,2025-12-31,,eligible
 716634,READING INTERNATIONAL INC,US-NY,276800000,7830,Services-Motion Picture Theaters,I,3,2025-12-31,RDI RDIB,eligible
@@ -230,6 +231,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 852772,DENNY'S Corp,US-SC,541389000,5812,Retail-Eating  Places,G,3,2024-12-25,,eligible
 854775,DIGI INTERNATIONAL INC,US-MN,254203000,3576,Computer Communications Equipment,D,3,2026-09-30,DGII,eligible
 856982,MERIT MEDICAL SYSTEMS INC,US-UT,994852000,3841,Surgical & Medical Instruments & Apparatus,D,3,2025-12-31,MMSI,eligible
+857949,Enlightify Inc.,CN-,294320803,2870,Agricultural Chemicals,D,3,2025-06-30,,eligible
 858655,HAYNES INTERNATIONAL INC,US-IN,490215000,3310,"Steel Works, Blast Furnaces & Rolling & Finishing Mills",D,3,2023-09-30,,eligible
 859598,SEACOR HOLDINGS INC /NEW/,US-FL,799966000,4412,Deep Sea Foreign Transportation of  Freight,E,3,2020-12-31,,eligible
 866273,MATRIX SERVICE CO,US-OK,1416680000,1700,Construction - Special Trade Contractors,C,3,2026-06-30,MTRX,eligible
@@ -274,6 +276,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 896156,ETHAN ALLEN INTERIORS INC,US-CT,746684000,2511,"Wood Household Furniture, (No Upholstered)",D,3,2026-06-30,ETD,eligible
 896264,USANA HEALTH SCIENCES INC,US-UT,1060902000,2833,Medicinal Chemicals & Botanical Products,D,3,2026-01-03,USNA,eligible
 897077,ALAMO GROUP INC,US-TX,1119138000,3523,Farm Machinery & Equipment,D,3,2025-12-31,ALG,eligible
+897448,AMARIN CORP PLC\UK,IE-,429755000,2834,Pharmaceutical Preparations,D,3,2025-12-31,AMRN,eligible
 899751,TITAN INTERNATIONAL INC,US-IL,1448666000,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",D,3,2025-12-31,TWI,eligible
 899923,MYRIAD GENETICS INC,US-UT,851100000,2835,In Vitro & In Vivo Diagnostic Substances,D,3,2025-12-31,MYGN,eligible
 901491,PAPA JOHNS INTERNATIONAL INC,US-KY,1619248000,5812,Retail-Eating  Places,G,3,2025-12-28,PZZA,eligible
@@ -304,8 +307,10 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 919956,"Diversicare Healthcare Services, Inc.",US-TN,475020000,8051,Services-Skilled Nursing Care Facilities,I,3,2020-12-31,,eligible
 920371,"Simpson Manufacturing Co., Inc.",US-CA,1136539000,3420,"Cutlery, Handtools & General Hardware",D,3,2025-12-31,SSD,eligible
 921299,"KYNTRA BIO, INC.",US-CA,256577000,2834,Pharmaceutical Preparations,D,3,2025-12-31,KYNB,eligible
+921582,IMAX CORP,CA-ON,395664000,3861,Photographic Equipment & Supplies,D,3,2025-12-31,IMAX,eligible
 922358,FERRELLGAS PARTNERS L P,US-KS,1684392000,5900,Retail-Miscellaneous Retail,G,3,2026-07-31,FGPR,eligible
 924822,MILLER INDUSTRIES INC /TN/,US-TN,818166000,3713,Truck & Bus Bodies,D,3,2025-12-31,MLR,eligible
+925645,CENTRAL EUROPEAN MEDIA ENTERPRISES LTD,CZ-,694804000,4833,Television Broadcasting Stations,E,3,2019-12-31,,eligible
 926282,"ADTRAN Holdings, Inc.",US-AL,530061000,3661,Telephone & Telegraph Apparatus,D,3,2025-12-31,ADTN,eligible
 926326,"OMNICELL, INC.",US-CA,897027000,3571,Electronic Computers,D,3,2025-12-31,OMCL,eligible
 927003,ADVANCED ENERGY INDUSTRIES INC,US-CO,788948000,3679,"Electronic Components, NEC",D,3,2025-12-31,AEIS,eligible
@@ -319,6 +324,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 937556,MASIMO CORP,US-CA,937837000,3845,Electromedical & Electrotherapeutic Apparatus,D,3,2026-01-03,,eligible
 939767,"EXELIXIS, INC.",US-CA,967775000,2836,"Biological Products, (No Diagnostic Substances)",D,3,2026-01-02,EXEL,eligible
 939930,"PYXUS INTERNATIONAL, INC.",US-NC,1527261000,5150,Wholesale-Farm Product Raw Materials,F,3,2026-03-31,PYYX,eligible
+943184,"Ever-Glory International Group, Inc.",CN-,383101000,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,D,3,2021-12-31,,eligible
 944148,"CBIZ, Inc.",US-OH,948424000,7389,"Services-Business Services, NEC",I,3,2025-12-31,,eligible
 944809,"OPKO HEALTH, INC.",US-FL,901935000,2834,Pharmaceutical Preparations,D,3,2025-12-31,OPK,eligible
 945114,GLOBAL INDUSTRIAL Co,US-NY,946900000,5084,Wholesale-Industrial Machinery & Equipment,F,3,2025-12-31,GIC,eligible
@@ -326,6 +332,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 949039,"DIAMOND OFFSHORE DRILLING, INC.",US-TX,980644000,1381,Drilling Oil & Gas Wells,B,3,2023-12-31,,eligible
 949157,CENTURY ALUMINUM CO,US-IL,1836600000,3334,Primary Production of  Aluminum,D,3,2025-12-31,CENX,eligible
 949870,BOSTON BEER CO INC,US-MA,1329108000,2082,Malt Beverages,D,3,2025-12-27,SAM,eligible
+1000229,CORE LABORATORIES N V,NL-,668210000,1389,"Oil & Gas Field Services, NEC",B,3,2022-12-31,,eligible
 1000623,"Mativ Holdings, Inc.",US-GA,1022800000,2621,Paper Mills,D,3,2025-12-31,MATV,eligible
 1001385,"NWPX Infrastructure, Inc.",US-WA,279317000,3317,Steel Pipe & Tubes,D,3,2025-12-31,NWPX,eligible
 1002590,"STAR GROUP, L.P.",US-CT,1753872000,5990,"Retail-Retail Stores, NEC",G,3,2026-09-30,SGU,eligible
@@ -362,6 +369,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1043000,"SONIDA SENIOR LIVING, INC.",US-TX,447100000,8050,Services-Nursing & Personal Care Facilities,I,3,2025-12-31,SNDA,eligible
 1043337,STONERIDGE INC,US-MI,834289000,3714,Motor Vehicle Parts & Accessories,D,3,2025-12-31,SRI,eligible
 1045309,W R GRACE & CO,US-MD,1958100000,2800,Chemicals & Allied Products,D,3,2020-12-31,,eligible
+1046102,RB GLOBAL INC.,CA-,1318641000,7389,"Services-Business Services, NEC",I,3,2025-12-31,RBA,eligible
 1046311,CHOICE HOTELS INTERNATIONAL INC /DE,US-MD,1114820000,7011,Hotels & Motels,I,3,2025-12-31,CHH,eligible
 1046568,PERDOCEO EDUCATION Corp,US-IL,627704000,8200,Services-Educational Services,I,3,2025-12-31,PRDO,eligible
 1047335,NATIONAL HEALTHCARE CORP,US-TN,996383000,8051,Services-Skilled Nursing Care Facilities,I,3,2025-12-31,NHC,eligible
@@ -426,6 +434,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1101680,DZS INC.,US-TX,306882000,3661,Telephone & Telegraph Apparatus,D,3,2023-12-31,,eligible
 1104485,"NORTHERN OIL & GAS, INC.",US-MN,472402000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,NOG,eligible
 1104657,MATERION Corp,US-OH,1185424000,3460,Metal Forgings & Stampings,D,3,2025-12-31,MTRN,eligible
+1108320,SMTC CORP,CA-ON,372511000,3672,Printed Circuit Boards,D,4,2021-01-03,,eligible
 1108426,TXNM ENERGY INC,US-NM,1457603000,4911,Electric Services,E,3,2025-12-31,TXNM,eligible
 1108827,"QEP RESOURCES, INC.",US-CO,1206200000,1311,Crude Petroleum & Natural Gas,B,3,2020-12-31,,eligible
 1109116,ENTRAVISION COMMUNICATIONS CORP,US-CA,273575000,4833,Television Broadcasting Stations,E,3,2025-12-31,EVC,eligible
@@ -453,6 +462,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1145197,INSULET CORP,US-MA,738200000,3841,Surgical & Medical Instruments & Apparatus,D,3,2025-12-31,PODD,eligible
 1156388,BIG 5 SPORTING GOODS Corp,US-CA,996495000,5940,Retail-Miscellaneous Shopping Goods Stores,G,4,2024-12-29,,eligible
 1157408,"Stride, Inc.",US-VA,1015752000,8200,Services-Educational Services,I,3,2026-06-30,LRN,eligible
+1157762,CHINA AUTOMOTIVE SYSTEMS INC/2,CN-,431427000,3714,Motor Vehicle Parts & Accessories,D,3,2024-12-31,,eligible
 1158172,"COMSCORE, INC.",US-VA,388645000,7389,"Services-Business Services, NEC",I,3,2025-12-31,SCOR,eligible
 1158324,"COGENT COMMUNICATIONS HOLDINGS, INC.",US-,546159000,4899,"Communications Services, NEC",E,3,2025-12-31,CCOI,eligible
 1159167,IROBOT CORP,US-MA,1214010000,3630,Household Appliances,D,3,2024-12-28,,eligible
@@ -481,6 +491,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1267565,"COLLEGIUM PHARMACEUTICAL, INC",US-MA,296701000,2834,Pharmaceutical Preparations,D,3,2025-12-31,COLL,eligible
 1270073,"INTERCEPT PHARMACEUTICALS, INC.",US-NY,252002000,2834,Pharmaceutical Preparations,D,3,2022-12-31,,eligible
 1272830,VONAGE HOLDINGS CORP,US-NJ,1189346000,4813,Telephone Communications (No Radiotelephone),E,3,2021-12-31,,eligible
+1273441,GRAN TIERRA ENERGY INC.,CA-AB,570983000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,GTE,eligible
 1273931,MONEYGRAM INTERNATIONAL INC,US-TX,1285100000,7389,"Services-Business Services, NEC",I,3,2022-12-31,,eligible
 1275158,NOODLES & Co,US-CO,462411000,5812,Retail-Eating  Places,G,4,2025-12-30,NDLS,eligible
 1275187,ANGIODYNAMICS INC,US-NY,264157000,3841,Surgical & Medical Instruments & Apparatus,D,3,2026-05-31,ANGO,eligible
@@ -521,6 +532,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1324272,"Ruths Hospitality Group, Inc.",US-FL,468026000,5812,Retail-Eating  Places,G,3,2022-12-25,,eligible
 1324948,RBC Bearings INC,US-CT,727461000,3562,Ball & Roller Bearings,D,3,2026-03-28,RBC,eligible
 1326200,GENCO SHIPPING & TRADING LTD,US-NY,389496000,4412,Deep Sea Foreign Transportation of  Freight,E,3,2025-12-31,GNK,eligible
+1333274,MERCER INTERNATIONAL INC.,CA-BC,1624411000,2611,Pulp Mills,D,3,2025-12-31,MERCQ,eligible
 1333835,Casa Systems Inc,US-MA,282297000,3663,Radio & Tv Broadcasting & Communications Equipment,D,3,2022-12-31,,eligible
 1334036,"Crocs, Inc.",US-CO,1230593000,3021,Rubber & Plastics Footwear,D,3,2025-12-31,CROX,eligible
 1336047,"Boardwalk Pipeline Partners, LP",US-TX,1295200000,4922,Natural Gas Transmission,E,3,2025-12-31,,eligible
@@ -533,6 +545,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1350381,INNERWORKINGS INC,US-IL,1157834000,7389,"Services-Business Services, NEC",I,3,2019-12-31,,eligible
 1350593,"Mueller Water Products, Inc.",US-GA,968000000,3490,Miscellaneous Fabricated Metal Products,D,3,2026-09-30,MWA,eligible
 1352081,Cardinal Ethanol LLC,US-IN,260669352,2860,Industrial Organic Chemicals,D,3,2023-09-30,,eligible
+1353970,China XD Plastics Co Ltd,-,1448204826,3086,Plastics Foam Products,D,3,2020-12-31,,eligible
 1354327,"PGT Innovations, Inc.",US-FL,744956000,3442,"Metal Doors, Sash, Frames, Moldings & Trim",D,3,2023-12-30,,eligible
 1356576,"SUPERNUS PHARMACEUTICALS, INC.",US-MD,392755000,2834,Pharmaceutical Preparations,D,3,2025-12-31,,eligible
 1356949,Houston Wire & Cable CO,US-TX,338286000,5063,"Wholesale-Electrical Apparatus & Equipment, Wiring Supplies ",F,3,2020-12-31,,eligible
@@ -570,6 +583,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1403431,"Heritage-Crystal Clean, Inc.",US-IL,444427000,4950,Sanitary Services,E,3,2022-12-31,,eligible
 1406666,"CALIX, INC",US-CA,424330000,4899,"Communications Services, NEC",E,3,2025-12-31,CALX,eligible
 1408198,MSCI Inc.,US-NY,1557796000,7389,"Services-Business Services, NEC",I,3,2025-12-31,MSCI,eligible
+1408710,Fabrinet,KY-,1641836000,3661,Telephone & Telegraph Apparatus,D,3,2026-06-26,FN,eligible
 1409171,Titan Machinery Inc.,US-ND,1305171000,5990,"Retail-Retail Stores, NEC",G,4,2026-01-31,TITN,eligible
 1411688,"Container Store Group, Inc.",US-TX,915953000,5700,"Retail-Home Furniture, Furnishings & Equipment Stores",G,3,2024-03-30,,eligible
 1415404,EchoStar CORP,US-CO,1886081000,4899,"Communications Services, NEC",E,3,2025-12-31,ECHO,eligible
@@ -600,6 +614,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1455684,"TPI COMPOSITES, INC",US-AZ,1436500000,3510,Engines & Turbines,D,3,2025-12-31,,eligible
 1458891,Noble Corp,US-TX,1305438000,1381,Drilling Oil & Gas Wells,B,3,2021-12-31,,eligible
 1460329,"Fluent, Inc.",US-NY,281684000,7310,Services-Advertising,I,3,2025-12-31,FLNT,eligible
+1462418,ALTISOURCE PORTFOLIO SOLUTIONS S.A.,LU-,648651000,7380,Services-Miscellaneous Business Services,I,3,2025-12-31,ASPS ASPSW ASPSZ,eligible
 1465872,VANTAGE DRILLING INTERNATIONAL,US-TX,760848000,1381,Drilling Oil & Gas Wells,B,3,2022-12-31,,eligible
 1466593,Otter Tail Corp,US-MN,919503000,4911,Electric Services,E,3,2025-12-31,OTTR,eligible
 1468328,Addus HomeCare Corp,US-TX,648791000,8082,Services-Home Health Care Services,I,3,2025-12-31,ADUS,eligible
@@ -613,6 +628,8 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1487952,"Vishay Precision Group, Inc.",US-PA,283958000,3670,Electronic Components & Accessories,D,3,2025-12-31,VPG,eligible
 1488139,"Ameresco, Inc.",US-MA,866933000,1700,Construction - Special Trade Contractors,C,3,2025-12-31,AMRC,eligible
 1489096,"Thermon Group Holdings, Inc.",US-TX,383486000,3620,Electrical Industrial Apparatus,D,3,2026-03-31,,eligible
+1492426,Horizon Therapeutics Public Ltd Co,IE-,1300029000,2834,Pharmaceutical Preparations,D,3,2022-12-31,,eligible
+1492658,Wright Medical Group N.V.,NL-TN,920900000,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",D,3,2019-12-29,,eligible
 1495320,"Vera Bradley, Inc.",US-IN,495212000,3100,Leather & Leather Products,D,3,2026-01-31,VRA,eligible
 1498068,"American Renal Associates Holdings, Inc.",US-MA,822522000,8090,"Services-Misc Health & Allied Services, NEC",I,3,2019-12-31,,eligible
 1499717,"Staffing 360 Solutions, Inc.",US-NY,278478000,7363,Services-Help Supply Services,I,3,2023-12-30,,eligible
@@ -629,6 +646,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1517022,"Akebia Therapeutics, Inc.",US-MA,335001000,2834,Pharmaceutical Preparations,D,3,2025-12-31,AKBA,eligible
 1517175,"Chefs' Warehouse, Inc.",US-CT,1591834000,5141,"Wholesale-Groceries, General Line",F,3,2025-12-26,CHEF,eligible
 1520006,Matador Resources Co,US-TX,1026204000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,MTDR,eligible
+1520262,Alkermes plc.,IE-,1170947000,2834,Pharmaceutical Preparations,D,3,2025-12-31,ALKS,eligible
 1521036,"Lantheus Holdings, Inc.",US-MA,347337000,2835,In Vitro & In Vivo Diagnostic Substances,D,3,2025-12-31,LNTH,eligible
 1522727,"USA Compression Partners, LP",US-TX,698365000,4922,Natural Gas Transmission,E,3,2025-12-31,USAC,eligible
 1524025,"TILLY'S, INC.",US-CA,619300000,5600,Retail-Apparel & Accessory Stores,G,3,2026-01-31,TLYS,eligible
@@ -644,6 +662,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1533924,Amplify Energy Corp.,US-TX,275575000,1311,Crude Petroleum & Natural Gas,B,3,2025-12-31,AMPY,eligible
 1534675,Tecnoglass Holdings Inc.,US-FL,430912000,3211,Flat Glass,D,3,2025-12-31,TGLS,eligible
 1534992,"Fiesta Restaurant Group, Inc.",US-TX,660943000,5812,Retail-Eating  Places,G,4,2023-01-01,,eligible
+1537054,Gogo Inc.,CO-,308985000,4899,"Communications Services, NEC",E,3,2025-12-31,GOGO,eligible
 1540729,Foresight Energy LP,US-MO,841517000,1220,Silver Ores,B,3,2019-12-31,,eligible
 1540947,"EQM Midstream Partners, LP",US-PA,1630242000,4922,Natural Gas Transmission,E,3,2019-12-31,,eligible
 1547459,"Natural Grocers by Vitamin Cottage, Inc.",US-CO,903582000,5411,Retail-Grocery Stores,G,3,2026-09-30,NGVC,eligible
@@ -736,6 +755,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1638290,"MasterCraft Boat Holdings, Inc.",US-TN,466381000,3730,Ship & Boat Building & Repairing,D,3,2026-06-30,MCFT,eligible
 1638833,"Surgery Partners, Inc.",US-TN,1831400000,8062,"Services-General Medical & Surgical Hospitals, NEC",I,3,2025-12-31,SGRY,eligible
 1639300,"Ollie's Bargain Outlet Holdings, Inc.",US-PA,1408199000,5331,Retail-Variety Stores,G,3,2026-01-31,OLLI,eligible
+1639691,LivaNova PLC,GB-,1084170000,3845,Electromedical & Electrotherapeutic Apparatus,D,3,2025-12-31,LIVN,eligible
 1641614,CPI Card Group Inc.,US-CO,278073000,2750,Commercial Printing,D,3,2025-12-31,PMTS,eligible
 1641991,"SPX FLOW, Inc.",US-NC,1506600000,3540,Metalworkg Machinery & Equipment,D,3,2021-12-31,,eligible
 1642453,"Daseke, Inc.",US-TX,1737000000,4700,Transportation Services,E,3,2023-12-31,,eligible
@@ -743,12 +763,14 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1644378,RMR GROUP INC.,US-MA,713368000,8742,Services-Management Consulting Services,I,3,2026-09-30,RMR,eligible
 1644406,"Hostess Brands, Inc.",US-KS,907675000,2050,Bakery Products,D,3,2022-12-31,,eligible
 1644440,GCP Applied Technologies Inc.,US-GA,1013500000,2800,Chemicals & Allied Products,D,3,2021-12-31,,eligible
+1645113,NovoCure Ltd,JE-,351318000,3841,Surgical & Medical Instruments & Apparatus,D,3,2025-12-31,NVCR,eligible
 1646228,At Home Group Inc.,US-TX,1365035000,5700,"Retail-Home Furniture, Furnishings & Equipment Stores",G,4,2021-01-30,,eligible
 1647088,WillScot Holdings Corp,US-AZ,1063665000,7350,Services-Miscellaneous Equipment Rental & Leasing,I,3,2025-12-31,WSC,eligible
 1647513,Noble Midstream Partners LP,US-TX,703801000,4610,Pipe Lines (No Natural Gas),E,3,2020-12-31,,eligible
 1649744,DULUTH HOLDINGS INC.,US-WI,615624000,5600,Retail-Apparel & Accessory Stores,G,3,2026-02-01,DLTH,eligible
 1650445,Quorum Health Corp,US-TN,1689626000,8062,"Services-General Medical & Surgical Hospitals, NEC",I,3,2019-12-31,,eligible
 1650962,"Welbilt, Inc.",US-FL,1593900000,3580,Refrigeration & Service Industry Machinery,D,3,2021-12-31,,eligible
+1651308,BeOne Medicines Ltd.,KY-,428212000,2834,Pharmaceutical Preparations,D,3,2025-12-31,ONC BEIGF,eligible
 1651561,"Tabula Rasa HealthCare, Inc.",US-NJ,284707000,7389,"Services-Business Services, NEC",I,3,2022-12-31,,eligible
 1652133,Oasis Midstream Partners LP,US-TX,410191000,1381,Drilling Oil & Gas Wells,B,3,2020-12-31,,eligible
 1653477,Ingevity Corp,US-SC,1292900000,2800,Chemicals & Allied Products,D,3,2025-12-31,NGVT,eligible
@@ -769,6 +791,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1672013,Acushnet Holdings Corp.,US-MA,1681357000,3949,"Sporting & Athletic Goods, NEC",D,3,2025-12-31,GOLF,eligible
 1673985,AdvanSix Inc.,US-NJ,1297393000,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",D,3,2025-12-31,ASIX,eligible
 1674168,Hilton Grand Vacations Inc.,US-FL,1838000000,7000,"Hotels, Rooming Houses, Camps & Other Lodging Places",I,3,2025-12-31,HGV,eligible
+1674416,CRISPR Therapeutics AG,CH-,289590000,2836,"Biological Products, (No Diagnostic Substances)",D,3,2025-12-31,CRSP,eligible
 1678463,"Forterra, Inc.",US-TX,1529752000,3272,"Concrete Products, Except Block & Brick",D,3,2021-12-31,,eligible
 1679049,"International Seaways, Inc.",US-NY,366184000,4400,Water Transportation,E,3,2025-12-31,INSW,eligible
 1679268,"MAMMOTH ENERGY SERVICES, INC.",US-OK,625012000,1389,"Oil & Gas Field Services, NEC",B,3,2025-12-31,TUSK,eligible
@@ -780,6 +803,7 @@ cik,name,location,revenue_2019,sic,sic_description,division,tenk_2017_2019,last_
 1688476,NEXTIER OILFIELD SOLUTIONS INC.,US-TX,1821556000,1389,"Oil & Gas Field Services, NEC",B,3,2022-12-31,,eligible
 1690769,"Alta Mesa Resources, Inc. /DE",US-TX,500220000,1311,Crude Petroleum & Natural Gas,B,3,2019-12-31,,eligible
 1691303,"WARRIOR MET COAL, INC.",US-AL,1268309000,1220,Silver Ores,B,3,2025-12-31,HCC,eligible
+1692412,Playa Hotels & Resorts N.V.,NL-,636477000,7011,Hotels & Motels,I,3,2024-12-31,,eligible
 1693256,"Select Water Solutions, Inc.",US-TX,1291589000,1389,"Oil & Gas Field Services, NEC",B,3,2025-12-31,WTTR,eligible
 1693317,"Cheniere Corpus Christi Holdings, LLC",US-TX,1405000000,4924,Natural Gas Distribution,E,3,2025-12-31,,eligible
 1694028,Liberty Energy Inc.,US-CO,1990346000,1389,"Oil & Gas Field Services, NEC",B,3,2025-12-31,LBRT,eligible
