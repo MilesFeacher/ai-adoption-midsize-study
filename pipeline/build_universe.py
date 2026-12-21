@@ -19,7 +19,8 @@ Implementation notes (recorded in data/universe/README.md):
     CY2019 XBRL frame, the annual period the SEC aligns with calendar 2019.
     Companies report revenue under different tags, so the largest value
     across the common revenue tags is used.
-  * "US company" = SEC location code starting "US-" in that frame.
+  * Companies are included wherever they are headquartered: any company that
+    files 10-Ks with the SEC counts (clarified 2026-12-21, see PREREGISTRATION.md).
   * A 10-K "for fiscal 2017 to 2019" = at least three 10-K filings whose
     period of report falls between 2017-01-01 and 2020-01-31 (the window
     covers retailers whose fiscal year ends in January).
@@ -140,10 +141,6 @@ def screen(sec):
             print(f"  checked {i} of {len(in_band)}", flush=True)
         row = dict(cik=cik, name=name, location=loc, revenue_2019=round(rev), sic="", sic_description="",
                    division="", tenk_2017_2019=0, last_10k="", tickers="", reason="")
-        if not loc.startswith("US-"):
-            row["reason"] = "not a US location"
-            rows.append(row)
-            continue
         sub = sec.get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")
         if not sub:
             row["reason"] = "no SEC filing record"
@@ -234,7 +231,7 @@ def write(rows, eligible, alloc, sample):
         "## How rules were applied",
         "",
         "- Fiscal 2019 revenue is each company's annual revenue in the SEC's CY2019 XBRL frame, the largest value across the common revenue tags.",
-        "- A US company has an SEC location code starting `US-` in that frame.",
+        "- Companies are included wherever they are headquartered; any 10-K filer counts. `location` shows each company's SEC location code.",
         "- The 10-K rule counts filings whose period of report falls between 2017-01-01 and 2020-01-31; three or more are required.",
         "- Companies with no SIC code are excluded and listed in `screen.csv`.",
         "- Later acquisitions and delistings are kept; `last_10k` shows each company's most recent 10-K.",
