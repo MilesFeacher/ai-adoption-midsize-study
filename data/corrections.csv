@@ -1,0 +1,136 @@
+cik,name,tag,start,end,filed_value,value,reason,accession
+1002590,"STAR GROUP, L.P.",EntityCommonStockSharesOutstanding,,2018-01-31,55887832000,55887832,"Entered 1,000 or more times too large, going by the years around it",0001564590-18-001143
+1005210,SUBURBAN PROPANE PARTNERS LP,EntityCommonStockSharesOutstanding,,2022-11-22,63485760000,63485760,"Entered 1,000 or more times too large, going by the years around it",0000950170-22-025646
+1005210,SUBURBAN PROPANE PARTNERS LP,EntityPublicFloat,,2022-03-25,1024497000000,1024497000,Matches the filing cover,0000950170-22-025646
+1005284,UNIVERSAL DISPLAY CORP \PA\,EntityPublicFloat,,2022-06-30,4384120131000,4384120131,Matches the filing cover,0000950170-23-004086
+1005284,UNIVERSAL DISPLAY CORP \PA\,EntityPublicFloat,,2023-06-30,320500461000,6320500461,Matches the filing cover,0000950170-24-018765
+1005284,UNIVERSAL DISPLAY CORP \PA\,EntityPublicFloat,,2024-06-28,9245044038000,9245044038,Matches the filing cover,0000950170-25-024151
+1005284,UNIVERSAL DISPLAY CORP \PA\,EntityPublicFloat,,2025-06-30,6792425456000,6792425456,"Entered 1,000 times too large, as in the same company's checked filings",0001193125-26-059371
+1023313,"FORRESTER RESEARCH, INC.",EntityPublicFloat,,2021-06-30,519000000000,519000000,Matches the filing cover,0000950170-22-003377
+1023313,"FORRESTER RESEARCH, INC.",EntityPublicFloat,,2022-06-30,532000000000,532000000,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-23-007151
+1023313,"FORRESTER RESEARCH, INC.",EntityPublicFloat,,2023-06-30,340000000000,340000000,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-24-028381
+1023313,"FORRESTER RESEARCH, INC.",EntityPublicFloat,,2024-06-30,197000000000,197000000,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-25-035158
+1023313,"FORRESTER RESEARCH, INC.",EntityPublicFloat,,2025-06-30,114000000000,114000000,"Entered 1,000 times too large, as in the same company's checked filings",0001193125-26-105114
+1049502,MKS INC,RevenueFromContractWithCustomerExcludingAssessedTax,2017-01-01,2017-03-31,437153000000,437153000,"Entered 1,000 times too large, going by the quarters around it",0001193125-18-155740
+1049502,MKS INC,RevenueFromContractWithCustomerExcludingAssessedTax,2018-01-01,2018-03-31,554275000000,554275000,"Entered 1,000 times too large, going by the quarters around it",0001193125-18-155740
+105319,"WW INTERNATIONAL, INC.",EntityCommonStockSharesOutstanding,,2017-07-26,64391084000,64391084,"Entered 1,000 or more times too large, going by the years around it",0001564590-17-016438
+105319,"WW INTERNATIONAL, INC.",EntityCommonStockSharesOutstanding,,2017-10-31,64530211000,64530211,"Entered 1,000 or more times too large, going by the years around it",0001564590-17-021994
+105319,"WW INTERNATIONAL, INC.",EntityCommonStockSharesOutstanding,,2018-02-01,64702012000,64702012,"Entered 1,000 or more times too large, going by the years around it",0001564590-18-003755
+105319,"WW INTERNATIONAL, INC.",EntityPublicFloat,,2017-06-30,932988279000,932988279,Matches the filing cover,0001564590-18-003755
+1057379,"HACKETT GROUP, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,2017-01-01,2017-03-31,71429,71429000,"Entered 1,000 times too small, going by the quarters around it",0001564590-18-012350
+1069258,"KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",EntityPublicFloat,,2018-06-29,1013200000000,1013200000,"The cover says billion, a typo for million",0001628280-19-002271
+1069258,"KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",EntityPublicFloat,,2019-06-28,2061500000000,2061500000,"The cover says billion, a typo for million",0001069258-20-000006
+1070081,"PTC THERAPEUTICS, INC.",EntityPublicFloat,,2025-06-30,3350589,3350589000,The cover leaves out that the figure is in thousands,0001104659-26-017575
+1076930,NOVANTA INC,EntityPublicFloat,,2019-06-28,3166216052000,3166216052,Matches the filing cover,0001564590-20-006601
+1076930,NOVANTA INC,EntityPublicFloat,,2020-07-03,3653922136000,3653922136,"Entered 1,000 times too large, as in the same company's checked filings",0001564590-21-009673
+1076930,NOVANTA INC,EntityPublicFloat,,2021-07-02,4835362420000,4835362420,"Entered 1,000 times too large, as in the same company's checked filings",0001564590-22-007880
+1076930,NOVANTA INC,EntityPublicFloat,,2022-07-01,4218704774000,4218704774,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-23-005365
+1076930,NOVANTA INC,EntityPublicFloat,,2023-06-30,5033820322000,5033820322,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-24-021689
+1076930,NOVANTA INC,EntityPublicFloat,,2024-06-28,4410636958000,4410636958,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-25-026131
+1076930,NOVANTA INC,EntityPublicFloat,,2025-06-27,3496559430000,3496559430,"Entered 1,000 times too large, as in the same company's checked filings",0001193125-26-064230
+1080014,"Innoviva, Inc.",EntityPublicFloat,,2021-06-30,840846560000,840846560,Matches the filing cover,0000950170-22-002169
+1080014,"Innoviva, Inc.",EntityPublicFloat,,2022-06-30,923930805000,923930805,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-23-005168
+1080014,"Innoviva, Inc.",EntityPublicFloat,,2023-06-30,731926690000,731926690,Matches the filing cover,0000950170-24-023237
+1108426,TXNM ENERGY INC,EntityCommonStockSharesOutstanding,,2019-07-26,79653624000,79653624,"Entered 1,000 or more times too large, going by the years around it",0001108426-19-000053
+1108426,TXNM ENERGY INC,EntityCommonStockSharesOutstanding,,2019-10-25,79653624000,79653624,"Entered 1,000 or more times too large, going by the years around it",0001108426-19-000060
+1108426,TXNM ENERGY INC,EntityCommonStockSharesOutstanding,,2020-02-21,79653624000,79653624,"Entered 1,000 or more times too large, going by the years around it",0001108426-20-000014
+1109116,ENTRAVISION COMMUNICATIONS CORP,EntityPublicFloat,,2021-06-30,459625242000,459625242,Matches the filing cover,0000950170-22-003821
+1109116,ENTRAVISION COMMUNICATIONS CORP,EntityPublicFloat,,2022-06-30,310382246000,310382246,Matches the filing cover,0000950170-23-008445
+1138723,ACCURAY INC,EntityPublicFloat,,2022-12-30,163066791000,163066791,Matches the filing cover,0000950170-23-047052
+1138723,ACCURAY INC,EntityPublicFloat,,2023-12-29,194140524000,194140524,Matches the filing cover,0000950170-24-108118
+1141103,CROSS COUNTRY HEALTHCARE INC,EntityCommonStockSharesOutstanding,,2020-07-31,37565758000,37565758,"Entered 1,000 or more times too large, going by the years around it",0001628280-20-011956
+1141103,CROSS COUNTRY HEALTHCARE INC,EntityCommonStockSharesOutstanding,,2020-10-31,37563384000,37563384,"Entered 1,000 or more times too large, going by the years around it",0001628280-20-015624
+1141103,CROSS COUNTRY HEALTHCARE INC,EntityCommonStockSharesOutstanding,,2021-04-30,37668729000,37668729,"Entered 1,000 or more times too large, going by the years around it",0001628280-21-009195
+1141103,CROSS COUNTRY HEALTHCARE INC,EntityCommonStockSharesOutstanding,,2021-07-31,38003670000,38003670,"Entered 1,000 or more times too large, going by the years around it",0001628280-21-015725
+1141103,CROSS COUNTRY HEALTHCARE INC,EntityCommonStockSharesOutstanding,,2021-10-31,38003670000,38003670,"Entered 1,000 or more times too large, going by the years around it",0001628280-21-021653
+1141103,CROSS COUNTRY HEALTHCARE INC,EntityCommonStockSharesOutstanding,,2022-04-30,38213868000,38213868,"Entered 1,000 or more times too large, going by the years around it",0001628280-22-012463
+1270073,"INTERCEPT PHARMACEUTICALS, INC.",EntityPublicFloat,,2017-06-30,8888156,998888156,Matches the filing cover,0001144204-18-011793
+1345126,Compass Diversified Holdings,EntityPublicFloat,,2017-06-30,880939,880939012,Matches the filing cover,0001345126-18-000014
+1345126,Compass Diversified Holdings,EntityPublicFloat,,2018-06-30,878536,878535519,Matches the filing cover,0001345126-19-000008
+1356949,Houston Wire & Cable CO,EntityPublicFloat,,2018-06-30,136842163000,136842163,Matches the filing cover,0001615774-19-004090
+1356949,Houston Wire & Cable CO,EntityPublicFloat,,2019-06-30,83886290000,83886290,Matches the filing cover,0001753926-20-000036
+1356949,Houston Wire & Cable CO,RevenueFromContractWithCustomerIncludingAssessedTax,2020-10-01,2020-12-31,65460,65460000,"Entered 1,000 times too small, going by the quarters around it",0001753926-21-000067
+1374535,Altra Industrial Motion Corp.,EntityCommonStockSharesOutstanding,,2019-04-29,64494632000000,64494632,"Entered 1,000 or more times too large, going by the years around it",0001564590-19-015690
+1374535,Altra Industrial Motion Corp.,EntityCommonStockSharesOutstanding,,2019-07-31,64504357000000,64504357,"Entered 1,000 or more times too large, going by the years around it",0001564590-19-026388
+1374535,Altra Industrial Motion Corp.,EntityCommonStockSharesOutstanding,,2019-10-25,64571214000000,64571214,"Entered 1,000 or more times too large, going by the years around it",0001564590-19-038174
+1417398,"Hillenbrand, Inc.",EntityPublicFloat,,2017-03-31,2259976,2259976005,Matches the filing cover,0001417398-17-000038
+1418819,Iridium Communications Inc.,RevenueFromContractWithCustomerExcludingAssessedTax,2017-01-01,2017-03-31,81773000000,81773000,"Entered 1,000 times too large, going by the quarters around it",0001418819-18-000010
+1418819,Iridium Communications Inc.,RevenueFromContractWithCustomerExcludingAssessedTax,2018-01-01,2018-03-31,89742000000,89742000,"Entered 1,000 times too large, going by the quarters around it",0001418819-18-000010
+1428439,"ROKU, INC",EntityPublicFloat,,2018-06-30,2857084378000000,2857084378,Matches the filing cover,0001564590-19-005829
+1469372,MSG NETWORKS INC.,EntityPublicFloat,,2018-12-31,1400,1400000000,Matches the filing cover,0001469372-19-000015
+1499717,"Staffing 360 Solutions, Inc.",EntityPublicFloat,,2020-06-27,7040,7040000,The cover leaves out that the figure is in thousands,0001493152-21-009047
+1500435,"GoPro, Inc.",EntityPublicFloat,,2017-06-30,868700000000,868700000,Matches the filing cover,0001500435-18-000010
+1528356,Genie Energy Ltd.,EntityPublicFloat,,2021-06-30,119200,119200000,Matches the filing cover,0001213900-22-012716
+1537054,Gogo Inc.,EntityPublicFloat,,2020-06-30,164358666000,164358666,Matches the filing cover,0001564590-21-012575
+1537054,Gogo Inc.,EntityPublicFloat,,2021-06-30,542628842000,542628842,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-22-002778
+1537054,Gogo Inc.,EntityPublicFloat,,2022-06-30,1054416152000,1054416152,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-23-005065
+1537054,Gogo Inc.,EntityPublicFloat,,2023-06-30,1106885385000,1106885385,Matches the filing cover,0000950170-24-022040
+1564902,United Parks & Resorts Inc.,EntityPublicFloat,,2019-06-28,1579259660000,1579259660,Matches the filing cover,0001564590-20-007020
+1564902,United Parks & Resorts Inc.,EntityPublicFloat,,2020-06-30,749219595000,749219595,"Entered 1,000 times too large, as in the same company's checked filings",0001564590-21-009459
+1564902,United Parks & Resorts Inc.,EntityPublicFloat,,2021-06-30,2560513794000,2560513794,"Entered 1,000 times too large, as in the same company's checked filings",0001564590-22-007356
+1564902,United Parks & Resorts Inc.,EntityPublicFloat,,2022-06-30,1782223945000,1782223945,Matches the filing cover,0000950170-23-005599
+1587246,"Cypress Environmental Partners, L.P.",EntityPublicFloat,,2019-06-30,31438258000,31438258,Matches the filing cover,0001387131-20-002906
+1587246,"Cypress Environmental Partners, L.P.",EntityPublicFloat,,2020-06-30,17978753000,17978753,Matches the filing cover,0001387131-21-003780
+1607716,"Vivint Solar, Inc.",EntityCommonStockSharesOutstanding,,2020-08-01,125414499000,125414499,"Entered 1,000 or more times too large, going by the years around it",0001564590-20-036826
+1632127,"Cable One, Inc.",EntityPublicFloat,,2022-06-30,5300000,5300000000,Matches the filing cover,0001437749-23-004428
+1638290,"MasterCraft Boat Holdings, Inc.",EntityPublicFloat,,2018-12-31,350210000000,350210000,Matches the filing cover,0001564590-19-034678
+1638290,"MasterCraft Boat Holdings, Inc.",EntityPublicFloat,,2019-12-29,286400000000,286400000,"Entered 1,000 times too large, as in the same company's checked filings",0001564590-20-043257
+1638290,"MasterCraft Boat Holdings, Inc.",EntityPublicFloat,,2021-01-03,461700000000,461700000,"Entered 1,000 times too large, as in the same company's checked filings",0001564590-21-046866
+1638290,"MasterCraft Boat Holdings, Inc.",EntityPublicFloat,,2022-01-02,515800000000,515800000,Matches the filing cover,0001564590-22-031335
+1638290,"MasterCraft Boat Holdings, Inc.",EntityPublicFloat,,2023-01-01,447000000000,447000000,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-23-045222
+1638290,"MasterCraft Boat Holdings, Inc.",EntityPublicFloat,,2023-12-31,327200000000,327200000,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-24-102002
+1638290,"MasterCraft Boat Holdings, Inc.",EntityPublicFloat,,2024-12-29,236100000000,236100000,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-25-111682
+1638290,"MasterCraft Boat Holdings, Inc.",EntityPublicFloat,,2025-12-28,238500000000,238500000,"Entered 1,000 times too large, as in the same company's checked filings",0001193125-26-387432
+1682745,VERRA MOBILITY Corp,EntityPublicFloat,,2022-06-30,2395635197000,2395635197,Matches the filing cover,0000950170-23-005603
+1683695,"International Money Express, Inc.",EntityPublicFloat,,2019-06-28,214803545000,214803545,Matches the filing cover,0001628280-20-003396
+1693256,"Select Water Solutions, Inc.",EntityPublicFloat,,2025-06-30,837400000000,837400000,Matches the filing cover,0001104659-26-017085
+1699136,"Cactus, Inc.",EntityPublicFloat,,2019-06-30,1600000,1600000000,Matches the filing cover,0001558370-20-001806
+19745,CHESAPEAKE UTILITIES CORP,EntityCommonStockSharesOutstanding,,2023-10-27,17796741000,17796741,"Entered 1,000 or more times too large, going by the years around it",0001628280-23-036449
+19745,CHESAPEAKE UTILITIES CORP,EntityCommonStockSharesOutstanding,,2024-05-06,22270177000,22270177,"Entered 1,000 or more times too large, going by the years around it",0001628280-24-021732
+19745,CHESAPEAKE UTILITIES CORP,EntityCommonStockSharesOutstanding,,2024-08-05,22449929000,22449929,"Entered 1,000 or more times too large, going by the years around it",0001628280-24-036214
+19745,CHESAPEAKE UTILITIES CORP,EntityCommonStockSharesOutstanding,,2024-11-04,22780819000,22780819,"Entered 1,000 or more times too large, going by the years around it",0001628280-24-046369
+19745,CHESAPEAKE UTILITIES CORP,EntityCommonStockSharesOutstanding,,2025-05-02,23327358000,23327358,"Entered 1,000 or more times too large, going by the years around it",0001628280-25-023220
+19745,CHESAPEAKE UTILITIES CORP,EntityCommonStockSharesOutstanding,,2025-08-04,23544479000,23544479,"Entered 1,000 or more times too large, going by the years around it",0001628280-25-039014
+19745,CHESAPEAKE UTILITIES CORP,EntityCommonStockSharesOutstanding,,2025-11-03,23650684000,23650684,"Entered 1,000 or more times too large, going by the years around it",0001628280-25-050291
+216085,HAVERTY FURNITURE COMPANIES INC,EntityPublicFloat,,2018-06-30,417443226000000,417443226,Matches the filing cover,0000216085-19-000005
+34563,FARMER BROTHERS CO,EntityCommonStockSharesOutstanding,,2024-10-01,21268223000000,21268223,"Entered 1,000 or more times too large, going by the years around it",0001104659-24-111487
+34563,FARMER BROTHERS CO,EntityCommonStockSharesOutstanding,,2025-10-01,21602012000000,21602012,"Entered 1,000 or more times too large, going by the years around it",0001104659-25-102170
+46129,ALLIENT INC,RevenueFromContractWithCustomerIncludingAssessedTax,2018-01-01,2018-06-30,74698,74698000,"Entered 1,000 times too small, going by the quarters around it",0001104659-19-043321
+46129,ALLIENT INC,RevenueFromContractWithCustomerIncludingAssessedTax,2018-01-01,2018-09-30,111073,111073000,"Entered 1,000 times too small, going by the quarters around it",0001104659-19-058331
+5981,AMERICAN VANGUARD CORP,EntityPublicFloat,,2023-06-30,503.9,503900000,Matches the filing cover,0000950170-24-037524
+704532,ONTO INNOVATION INC.,EntityPublicFloat,,2022-07-02,3072410193000,3072410193,Matches the filing cover,0000950170-23-004283
+704532,ONTO INNOVATION INC.,EntityPublicFloat,,2023-06-30,5659828744000,5659828744,Matches the filing cover,0000950170-24-020150
+704532,ONTO INNOVATION INC.,EntityPublicFloat,,2024-06-30,10757963994000,10757963994,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-25-026729
+704532,ONTO INNOVATION INC.,EntityPublicFloat,,2025-06-27,4817275689000,4817275689,"Entered 1,000 times too large, as in the same company's checked filings",0001193125-26-066937
+719413,HECLA MINING CO/DE/,EntityCommonStockSharesOutstanding,,2023-08-03,617339547000,617339547,"Entered 1,000 or more times too large, going by the years around it",0000950170-23-040271
+719413,HECLA MINING CO/DE/,EntityCommonStockSharesOutstanding,,2024-05-03,626290204000,626290204,"Entered 1,000 or more times too large, going by the years around it",0000950170-24-056495
+719413,HECLA MINING CO/DE/,EntityCommonStockSharesOutstanding,,2024-08-02,629715867000,629715867,"Entered 1,000 or more times too large, going by the years around it",0000950170-24-092450
+744187,REX AMERICAN RESOURCES Corp,EntityPublicFloat,,2020-07-31,722957,373238332,Matches the filing cover,0000930413-21-000765
+752714,MCGRATH RENTCORP,EntityPublicFloat,,2023-06-30,2264372153000,2264372153,Matches the filing cover,0000950170-24-017876
+752714,MCGRATH RENTCORP,EntityPublicFloat,,2024-06-30,2575595751000,2575595751,Matches the filing cover,0000950170-25-023116
+752714,MCGRATH RENTCORP,EntityPublicFloat,,2025-06-30,2853953135000,2853953135,"Entered 1,000 times too large, as in the same company's checked filings",0001193125-26-071463
+755001,UNITIL CORP,EntityPublicFloat,,2023-06-30,802806380000000,802806380,Matches the filing cover,0000950170-24-014186
+77159,"BAYTEX ENERGY USA, INC.",EntityPublicFloat,,2018-06-30,1148060849000,1086140215,Matches the filing cover,0000077159-19-000004
+778164,"Alto Ingredients, Inc.",EntityPublicFloat,,2022-06-30,266.5,266500000,Matches the filing cover,0001213900-23-019976
+795212,Kaspien Holdings Inc.,EntityPublicFloat,,2019-03-29,0,21287726,Matches the filing cover,0000930413-19-001668
+813298,"DESTINATION XL GROUP, INC.",EntityPublicFloat,,2021-07-30,199.9,199900000,Matches the filing cover,0000950170-22-004055
+822663,INTERPARFUMS INC,EntityPublicFloat,,2017-06-30,622944744000,622944744,Matches the filing cover,0001615774-18-001852
+822663,INTERPARFUMS INC,EntityPublicFloat,,2018-06-30,927581556000,927581556,Matches the filing cover,0001615774-19-003459
+835011,"SEMPREON, INC",EntityCommonStockSharesOutstanding,,2017-07-27,16715939000,16715939,"Entered 1,000 or more times too large, going by the years around it",0001628280-17-007917
+873303,"Sarepta Therapeutics, Inc.",EntityPublicFloat,,2022-06-30,6561646013000,6561646013,Matches the filing cover,0000950170-23-005062
+873303,"Sarepta Therapeutics, Inc.",EntityPublicFloat,,2023-06-30,10681685915000,10681685915,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-24-022036
+873303,"Sarepta Therapeutics, Inc.",EntityPublicFloat,,2024-06-30,15054650800000,15054650800,Matches the filing cover,0000950170-25-029973
+895447,SHOE STATION GROUP INC,EntityCommonStockSharesOutstanding,,2019-03-25,15374819000,15374819,"Entered 1,000 or more times too large, going by the years around it",0001564590-19-010585
+895447,SHOE STATION GROUP INC,EntityCommonStockSharesOutstanding,,2023-08-25,27359697000,27359697,"Entered 1,000 or more times too large, going by the years around it",0000950170-23-045928
+895447,SHOE STATION GROUP INC,EntityPublicFloat,,2018-08-03,395489636000,395489636,Matches the filing cover,0001564590-19-010585
+903129,Gentherm Inc,EntityPublicFloat,,2019-06-28,1378276957000,1378276957,Matches the filing cover,0001564590-20-005507
+903129,Gentherm Inc,EntityPublicFloat,,2020-06-30,1264214873000,1264214873,"Entered 1,000 times too large, as in the same company's checked filings",0001564590-21-009900
+903129,Gentherm Inc,EntityPublicFloat,,2021-06-30,2342097813000,2342097813,"Entered 1,000 times too large, as in the same company's checked filings",0001564590-22-005577
+903129,Gentherm Inc,EntityPublicFloat,,2022-06-30,2049990444000,2049990444,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-23-004405
+903129,Gentherm Inc,EntityPublicFloat,,2023-06-30,1841068675000,1841068675,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-24-018007
+903129,Gentherm Inc,EntityPublicFloat,,2024-06-28,1519329529000,1519329529,"Entered 1,000 times too large, as in the same company's checked filings",0000950170-25-023344
+903129,Gentherm Inc,EntityPublicFloat,,2025-06-30,853967174000,853967174,"Entered 1,000 times too large, as in the same company's checked filings",0001193125-26-059602
+913241,"STEVEN MADDEN, LTD.",EntityPublicFloat,,2020-06-30,2027460245000,2027460245,Matches the filing cover,0001628280-21-004895
+913241,"STEVEN MADDEN, LTD.",EntityPublicFloat,,2021-06-30,3550947572000,3550947572,Matches the filing cover,0001628280-22-004561
+918541,NN INC,EntityCommonStockSharesOutstanding,,2018-03-27,27579873000000,27579873,"Entered 1,000 or more times too large, going by the years around it",0001193125-18-104987
+927003,ADVANCED ENERGY INDUSTRIES INC,EntityPublicFloat,,2020-06-30,2563579586000000000,2563579586,Matches the filing cover,0001558370-21-001513
