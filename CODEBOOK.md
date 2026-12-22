@@ -29,6 +29,33 @@ Reports are read in order for each company, stopping at the first one judged Usi
 | 1 | 78 single sentences, version 1 | 0.31 |
 | 2 | 78 single sentences, version 2 | 0.30 |
 | 3 | 39 whole reports, version 3 | 0.58 |
-| Final | 80 whole reports, version 4 | Not yet run |
+| Final | 80 whole reports, version 4 | 0.48 |
 
-The final round must reach 0.70. If it falls short there is no further round: disagreements are settled together, the score is published, and results are marked preliminary.
+The final round needed 0.70 and fell short, so every result is marked preliminary. There is no further round.
+
+Miles and Claude gave the same answer on 55 of the 80 reports (69%). On the narrower question of whether a company is using AI now, they agreed on 68 of 80 (85%), a kappa of 0.64. That narrower score was not chosen in advance and does not replace the 0.48.
+
+## How the disagreements were settled
+
+All 25 disagreements were settled together on December 22, 2026, before any financial results were opened. Each one is listed in data/labels/final_check.csv. Settling them does not change the score.
+
+- **13 were "Planning to" against "Not using".** All were settled as Not using under rules 5 and 6. They do not affect any adoption year.
+- **12 decided whether a company counts as using AI.** They led to the clarifications below, which were then applied to similar wording in the other reports.
+
+| Wording | Judgment |
+| --- | --- |
+| "As we integrate AI", or in the first stage of adding it, with no sentence showing use | Planning to |
+| "Use, or may in the future use" | Planning to |
+| AI tools "being considered" or assessed before use | Planning to |
+| Staff must get approval to use AI | Using now |
+| Selling "intelligent automation" systems | Using now |
+| Marketing a partner's product that has AI in it | Using now |
+| AI used by a competitor or a company it part-owns | Not using |
+
+Two reports, F17 and F51, were settled after looking up the original filing, so the company name was known for those two.
+
+## How Claude read the reports
+
+Claude mostly read the part of each sentence around the AI term, and skipped sentences repeated from a company's earlier reports. Miles saw every sentence in full, so the final check also tested this shortcut.
+
+The final labels cover 1,050 reports. Their SHA-256 fingerprint is `087176015814309748ce4e5f6c6e628aa769e2efad121326b413650abeae8972`.
