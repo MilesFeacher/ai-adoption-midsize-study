@@ -102,4 +102,9 @@ Version 1 was committed on December 21, 2026 (appendix/PREREGISTRATION-v1.md). N
 
 ## Later changes
 
-None yet. Any change after this commit is listed here with its date, its reason and what data had been seen.
+Any change after the version 2 commit is listed here. No financial results had been opened when these were made.
+
+| Date | Change | Why |
+| --- | --- | --- |
+| December 22, 2026 | The final label check scored 0.48 against a target of 0.70. As planned, there is no further round and every result is marked preliminary | Miles and Claude agreed on 55 of 80 reports |
+| December 22, 2026 | The labeling rules were clarified while settling the disagreements, and the clarifications were applied to similar wording in other reports. They are listed in CODEBOOK.md | Several disagreements came from wording the rules did not cover |
