@@ -1,41 +1,33 @@
-# Labeling codebook, version 2
+# Labeling codebook, version 3
 
-Applies the labels in PREREGISTRATION.md ("Measuring AI adoption"). Version 1 failed its agreement check on 2026-12-21 (Cohen's kappa 0.31 on 77 of 78 sentences; one was marked unsure). This version replaces it. It was written before any outcome data was opened.
+Versions 1 and 2 labeled single sentences and both failed the agreement check on 2026-12-21 (Cohen's kappa 0.31 and 0.30; 0.70 required). Version 3 changes what is judged: one company's annual report (10-K) for one fiscal year, using all of its AI sentences together. It was written before any outcome data was opened.
 
-## Labels
+## The question
 
-Judge the sentence alone. Pick the first label that fits, reading from the top.
+Read every AI sentence from the report, with company names masked. Is this company using AI?
 
-| Label | Code | Use when | Counts in the study as |
-| --- | --- | --- | --- |
-| Implemented | I | The sentence plainly says the company uses AI now, or sells a product with AI in it now | Implemented |
-| Announced | A | A firm plan, evaluation, pilot, partnership or investment to use AI that is not in operation yet ("we plan to", "we are assessing", "we are investing in") | Announced |
-| Individual use | U | Employees use AI tools, or the company has policies, training, monitoring or approvals for staff use, with no company-wide adoption described | Not use |
-| Speculative | S | What AI may, could or might do, good or bad, including "if we use AI" and "we may use AI" | Not use |
-| Descriptive | D | Facts about AI outside the company's own use: competitors, regulators, attackers, the market, lawsuits, board oversight, or what AI is | Not use |
+| Judgment | Code | Use when |
+| --- | --- | --- |
+| Using now | 2 | At least one sentence says or shows the company uses AI in its business, or sells a product or service with AI in it |
+| Planning to | 1 | No sentence shows current use, but at least one gives a firm plan, evaluation, pilot, partnership or investment to use AI |
+| Not using | 0 | Neither. This includes every report with no AI sentences |
 
-The agreement check uses the three study labels (Not use, Announced, Implemented), so splitting Not use cannot raise the score.
+Pick the strongest level any sentence supports. One clear sentence is enough, however many vague ones surround it.
 
-## Edge rules
+## Rules
 
-1. Risk sentences count as Implemented when their main statement is current use: "we use generative AI tools that may raise risks", "our use of AI depends on skilled staff", "our use of AI presents risks".
-2. If the main statement is a may, could, might or if, the sentence is Speculative, even when it mentions "our use of AI": "our use of AI could expose us to liability". Exception: it names a specific AI tool already launched, which is Implemented.
-3. "PINC AI" and other AI brand names count only when the sentence says what the AI does. Otherwise Descriptive.
-4. AI inside a product or service sold today is Implemented.
-5. AI as a source of demand for the company's products (data centers, power, optical parts) is Descriptive.
-6. Owning a stake in an AI company, or teaching a course about AI, is Descriptive.
-7. A sentence that mixes current use and plans is Implemented. "Expanding our use of AI" counts as current use.
-8. Between Speculative and Descriptive, a may, could, might, would or if makes it Speculative.
+1. A reference to the company's own AI counts as Using now, even inside a risk sentence: "our AI systems", "our use of AI", "AI tools we use".
+2. "We may use AI", "if we adopt AI" and "failure to adopt AI could hurt us" do not show use or a plan.
+3. These alone are Not using: AI laws, competitors, attackers, lawsuits, market trends, customers who buy the company's products for AI, a stake in an AI company, a course about AI, or an executive's past job at an AI company.
+4. An AI brand name counts only if some sentence in the report says what the AI does.
+5. Policies, training or approvals for staff use of AI are Not using unless another sentence shows company use.
 
-## Function codes
+## What the judgment feeds
 
-Tagged on Announced and Implemented only, when the sentence names the function.
+- Adoption year: the first fiscal year judged Using now.
+- Announcement year: the first fiscal year judged Planning to or Using now.
+- Function tags (operations, sales, customer service, product and R&D, finance and administration, HR) are recorded by Claude for reports judged Using now, from the sentences that name a function. They are descriptive and are not part of the agreement check.
 
-| Code | Function |
-| --- | --- |
-| ops | Operations and supply chain |
-| sales | Sales and marketing |
-| cs | Customer service |
-| rd | Product and R&D |
-| fin | Finance and administration |
-| hr | Human resources |
+## Agreement check
+
+Claude judges every report with at least one AI sentence. Miles judges a random 40, at most one per company, without seeing Claude's judgments, company names or financials. Cohen's kappa on the three judgments must reach 0.70.
