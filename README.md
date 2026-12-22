@@ -2,7 +2,7 @@
 
 A yearly tracker of 827 mid-size public companies: which ones use AI, and how their market value, revenue and net worth compare with similar companies that do not.
 
-**Status:** data collection. The first results are not out yet. Financial results stay sealed until every company is labeled.
+**Status:** labeling is done and the analysis is being built. Financial results stay sealed until the analysis is frozen. The first results will be marked preliminary, because the check on the AI labels scored 0.48 on agreement and the target was 0.70. Details are in the [codebook](CODEBOOK.md).
 
 ## How it works
 
