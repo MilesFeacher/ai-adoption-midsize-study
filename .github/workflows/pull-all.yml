@@ -1,0 +1,35 @@
+name: Pull all eligible companies
+
+# Plan version 2. Run by hand from the Actions tab, and again each year after
+# 10-K season. Uses the SEC_USER_AGENT secret.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install packages
+        run: pip install requests
+
+      - name: Pull 10-Ks, AI sentences and sealed financials
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python pipeline/pull_all.py
+
+      - name: Save the results to the repo
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "All eligible companies: 10-K index, blind reports and sealed financials"
+          file_pattern: "data/filings/* data/reports/* data/sealed/*"
