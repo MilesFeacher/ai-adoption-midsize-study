@@ -1,0 +1,81 @@
+report,report_id,miles,claude,settled,reason
+F01,C786-8,Using now,Using now,Using now,
+F02,C776-1,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F03,C659-1,Not using,Not using,Not using,
+F04,C343-1,Not using,Not using,Not using,
+F05,C448-2,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F06,C570-1,Planning to,Using now,Using now,"Staff need approval to use AI, which is tracked use (rule 2)"
+F07,C545-2,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F08,C751-1,Not using,Using now,Not using,The line never says the company owns or uses the AI firm
+F09,C347-1,Using now,Using now,Using now,
+F10,C752-5,Not using,Not using,Not using,
+F11,C038-1,Not using,Not using,Not using,
+F12,C512-2,Planning to,Planning to,Planning to,
+F13,C094-1,Not using,Not using,Not using,
+F14,C725-3,Using now,Using now,Using now,
+F15,C016-1,Not using,Not using,Not using,
+F16,C787-1,Using now,Not using,Not using,Board oversight of an AI policy is not use (rule 3)
+F17,C824-1,Using now,Not using,Not using,The AI belongs to a competitor (rule 6)
+F18,C540-3,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F19,C197-3,Using now,Not using,Using now,"The company sells ""intelligent automation"" systems, which is on the AI term list"
+F20,C441-3,Using now,Using now,Using now,
+F21,C199-1,Using now,Not using,Not using,A stake in an AI company is not use (rule 6)
+F22,C099-5,Planning to,Planning to,Planning to,
+F23,C606-1,Planning to,Using now,Planning to,"""As we integrate AI"" is a project underway"
+F24,C231-9,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F25,C307-3,Not using,Not using,Not using,
+F26,C773-2,Using now,Using now,Using now,
+F27,C815-4,Not using,Not using,Not using,
+F28,C375-1,Using now,Using now,Using now,
+F29,C293-1,Not using,Using now,Planning to,"AI tools ""being considered"" is an evaluation (rule 4)"
+F30,C690-1,Not using,Not using,Not using,
+F31,C480-1,Not using,Not using,Not using,
+F32,C618-3,Not using,Not using,Not using,
+F33,C555-1,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F34,C020-1,Using now,Using now,Using now,
+F35,C812-1,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F36,C127-1,Using now,Planning to,Using now,The company co-markets a product with AI in it
+F37,C440-1,Not using,Not using,Not using,
+F38,C515-1,Using now,Using now,Using now,
+F39,C767-6,Using now,Not using,Not using,Power parts for AI chips are not AI use (rule 6)
+F40,C146-1,Not using,Not using,Not using,
+F41,C012-1,Not using,Not using,Not using,
+F42,C688-5,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F43,C393-3,Not using,Not using,Not using,
+F44,C267-1,Using now,Using now,Using now,
+F45,C492-1,Not using,Not using,Not using,
+F46,C227-3,Not using,Not using,Not using,
+F47,C008-1,Not using,Not using,Not using,
+F48,C796-1,Not using,Not using,Not using,
+F49,C727-1,Not using,Not using,Not using,
+F50,C205-5,Not using,Not using,Not using,
+F51,C566-2,Using now,Not using,Not using,"The line describes generative AI in general, in a passage on cyberattacks"
+F52,C428-7,Not using,Not using,Not using,
+F53,C672-2,Using now,Using now,Using now,
+F54,C687-1,Not using,Not using,Not using,
+F55,C420-3,Using now,Using now,Using now,
+F56,C429-1,Using now,Using now,Using now,
+F57,C553-1,Planning to,Planning to,Planning to,
+F58,C177-2,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F59,C416-1,Using now,Using now,Using now,
+F60,C623-3,Using now,Using now,Using now,
+F61,C567-1,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F62,C630-3,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F63,C129-2,Not using,Not using,Not using,
+F64,C757-3,Not using,Not using,Not using,
+F65,C731-1,Planning to,Using now,Planning to,"""Use, or may in the future use"" never commits to current use"
+F66,C628-1,Not using,Not using,Not using,
+F67,C206-1,Using now,Using now,Using now,
+F68,C771-5,Using now,Using now,Using now,
+F69,C549-2,Not using,Not using,Not using,
+F70,C151-1,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F71,C816-1,Planning to,Not using,Not using,No current use or firm plan shown (rule 5 or 6)
+F72,C575-1,Not using,Not using,Not using,
+F73,C650-1,Not using,Not using,Not using,
+F74,C317-1,Not using,Not using,Not using,
+F75,C116-2,Not using,Not using,Not using,
+F76,C225-2,Using now,Using now,Using now,
+F77,C713-2,Not using,Not using,Not using,
+F78,C061-1,Using now,Using now,Using now,
+F79,C759-1,Not using,Not using,Not using,
+F80,C734-1,Not using,Not using,Not using,
